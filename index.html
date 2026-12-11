@@ -183,9 +183,9 @@ h2 small{display:block;font:400 1rem/1.4 var(--body);color:var(--muted);margin-t
 
 /* quest log: list of quests + the selected one in detail */
 .log{display:grid;gap:1.5rem;align-items:start}
-@media (min-width:60rem){.log{grid-template-columns:17rem 1fr}.log .quest{grid-column:2}.qlist{grid-row:1 / span 4}}
+@media (min-width:60rem){.log{grid-template-columns:17rem 1fr}.log .quest{grid-column:2}.qlist{grid-row:1 / span 13}}
 .qlist{padding:.6rem;display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:thin}
-@media (min-width:60rem){.qlist{flex-direction:column;position:sticky;top:5.5rem;overflow:visible}}
+@media (min-width:60rem){.qlist{flex-direction:column;position:sticky;top:5.5rem;max-height:calc(100vh - 7rem);overflow-y:auto}}
 .qlist button{all:unset;box-sizing:border-box;cursor:pointer;flex:0 0 auto;display:grid;gap:.2rem;padding:.75rem .9rem .75rem 1.6rem;position:relative;min-height:3.5rem}
 .qlist button b{font:600 1.15rem/1.1 var(--pixel)}
 .qlist button span{font-size:.8rem;color:var(--muted)}
@@ -392,7 +392,16 @@ footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel
     <div class="log">
       <div class="panel qlist" role="tablist" aria-label="Missões" data-en-aria="Quests">
         <button role="tab" id="t-pai" aria-controls="q-pai"><b>Personal AI</b><span><span data-en="Main quest">Missão principal</span>, 2026</span></button>
+        <button role="tab" id="t-eld" aria-controls="q-eld"><b>Eldervale Online</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-frs" aria-controls="q-frs"><b>AI Freestyle</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-ilha" aria-controls="q-ilha"><b>Ilha Náufraga</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-cv" aria-controls="q-cv"><b>Curriculum Generator</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-ar" aria-controls="q-ar"><b>Ar</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-zt" aria-controls="q-zt"><b>Zoom Caption Translator</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-vh" aria-controls="q-vh"><b>Monitor de vagas</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-ec" aria-controls="q-ec"><b>English Coach</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
         <button role="tab" id="t-map" aria-controls="q-map"><b>Map Tracker</b><span><span data-en="Side quest">Missão secundária</span>, 2025</span></button>
+        <button role="tab" id="t-ig" aria-controls="q-ig"><b>Instagram Follower Checker</b><span><span data-en="Side quest">Missão secundária</span>, 2025</span></button>
         <button role="tab" id="t-gdm" aria-controls="q-gdm"><b>GDM ERP</b><span><span data-en="Side quest">Missão secundária</span>, 2023</span></button>
         <button role="tab" id="t-pl" aria-controls="q-pl"><b>Playlistfy</b><span><span data-en="Side quest">Missão secundária</span>, 2023</span></button>
       </div>
@@ -426,6 +435,194 @@ footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel
         </div>
       </div>
 
+      <div class="panel quest" id="q-eld" role="tabpanel" aria-labelledby="t-eld">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>Eldervale Online</h3>
+            <p data-en="A multiplayer isometric fantasy RPG for up to 10 friends in the browser: gear-defined builds, real-time combat with telegraphed boss mechanics, instanced dungeons, personal loot and 1–99 skills.">RPG de fantasia isométrico e multiplayer para jogar com até 10 amigos no navegador: builds definidas pelo equipamento, combate em tempo real com chefes de mecânicas telegrafadas, masmorras instanciadas, loot pessoal e habilidades de 1 a 99.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="Three.js and React client with Vite, TypeScript monorepo">Cliente em Three.js e React com Vite, monorepo em TypeScript</li>
+              <li data-en="Authoritative Colyseus/WebSocket server: party, chat and gear inspection">Servidor autoritativo com Colyseus e WebSocket: grupo, chat e inspeção de equipamento</li>
+              <li data-en="Persistence with built-in node:sqlite and automatic daily backups">Persistência com o node:sqlite nativo e backup diário automático</li>
+              <li data-en="Monte-Carlo simulation to balance loot and XP">Simulação Monte Carlo para balancear loot e XP</li>
+              <li data-en="Network bots that clear the dungeon together and Playwright tests with two browsers">Bots de rede que limpam a masmorra juntos e testes com Playwright em dois navegadores</li>
+              <li data-en="Single-port private server with invite code and Docker">Servidor privado em uma porta, com código de convite e Docker</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-rare)">Three.js</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-legend)">Node.js</li><li style="--c:var(--r-legend)">Colyseus</li><li style="--c:var(--r-epic)">SQLite</li><li style="--c:var(--r-unc)">Docker</li><li style="--c:var(--r-unc)">Playwright</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/eldervale-online" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-frs" role="tabpanel" aria-labelledby="t-frs">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>AI Freestyle</h3>
+            <p data-en="A Brazilian freestyle rap battle against an AI: low-poly 3D arena, 90 BPM boom-bap beat, an opponent MC that rhymes in Portuguese and a judge that scores by category.">Batalha de freestyle brasileira contra uma IA: arena 3D low-poly, beat boom-bap a 90 BPM, um MC adversário que rima em português e um juiz que dá nota por categoria.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="3D arena with React Three Fiber and a beat driven by Tone.js">Arena 3D com React Three Fiber e beat sincronizado com Tone.js</li>
+              <li data-en="Swappable AI providers: keyless mock, free local Ollama, or OpenAI">Provedores de IA trocáveis: mock sem chave, Ollama local e grátis, ou OpenAI</li>
+              <li data-en="Opponent voice with fallback: local Kokoro, Edge neural, OpenAI and speechSynthesis">Voz do adversário com fallback: Kokoro local, Edge neural, OpenAI e speechSynthesis</li>
+              <li data-en="Answer by text or microphone (Whisper)">Resposta por texto ou microfone (Whisper)</li>
+              <li data-en="Zod-validated routes and a Zustand state machine, tested with Vitest">Rotas validadas com Zod e máquina de estados em Zustand, com testes em Vitest</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-rare)">Next.js</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Three.js</li><li style="--c:var(--r-common)">Tone.js</li><li style="--c:var(--r-legend)">Ollama</li><li style="--c:var(--r-legend)">OpenAI</li><li style="--c:var(--r-common)">Zod</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/ai-freestyle" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-ilha" role="tabpanel" aria-labelledby="t-ilha">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>Ilha Náufraga</h3>
+            <p data-en="A survival game on a tropical archipelago that runs straight in the browser with no build step: gather, craft, fish, farm, build a raft and relight the lighthouse to get rescued.">Jogo de sobrevivência num arquipélago tropical que roda direto no navegador, sem etapa de build: coletar, fabricar, pescar, plantar, montar uma jangada e reacender o farol para ser resgatado.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="Ocean with Gerstner waves, sky, weather and textures generated in code">Oceano com ondas de Gerstner, céu, clima e texturas gerados por código</li>
+              <li data-en="Character with procedural animation and AI-generated 3D models (Meshy)">Personagem com animação procedural e modelos 3D gerados com IA (Meshy)</li>
+              <li data-en="Modular raft, diving, cave, fishing, farming and six skills">Jangada modular, mergulho, caverna, pesca, plantio e seis habilidades</li>
+              <li data-en="Online mode with a shared world over WebSocket">Modo online com mundo compartilhado via WebSocket</li>
+              <li data-en="Dynamic resolution and chunk culling to hold the frame rate">Resolução dinâmica e culling por blocos para manter o FPS</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-rare)">Three.js</li><li style="--c:var(--r-rare)">JavaScript</li><li style="--c:var(--r-legend)">WebSocket</li><li style="--c:var(--r-legend)">Node.js</li><li style="--c:var(--r-common)">WebAudio</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/stranded-island" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-cv" role="tabpanel" aria-labelledby="t-cv">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>Curriculum Generator</h3>
+            <p data-en="An AI resume generator: imports a LinkedIn profile or an existing resume, analyses the job post and writes a tailored version, with a match analysis and PDF or Word export.">Gerador de currículos com IA: importa o perfil do LinkedIn ou um currículo existente, analisa a vaga e gera uma versão adaptada, com análise de compatibilidade e exportação em PDF ou Word.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="PDF and DOCX parsing to extract the profile">Leitura de PDF e DOCX para extrair o perfil</li>
+              <li data-en="Job analysis, match and generation with Llama 3.3 via Groq">Análise da vaga, match e geração com Llama 3.3 via Groq</li>
+              <li data-en="Editor, side-by-side comparison and four templates, in Portuguese and English">Editor, comparação lado a lado e quatro templates, em português e inglês</li>
+              <li data-en="PDF (jsPDF) and DOCX export">Exportação em PDF (jsPDF) e DOCX</li>
+              <li data-en="Accounts with bcrypt, sessions and history in Prisma and SQLite">Contas com bcrypt, sessões e histórico em Prisma e SQLite</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-rare)">Next.js</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Tailwind</li><li style="--c:var(--r-epic)">Prisma</li><li style="--c:var(--r-epic)">SQLite</li><li style="--c:var(--r-legend)">Groq</li><li style="--c:var(--r-common)">jsPDF</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/curriculum-generator" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-ar" role="tabpanel" aria-labelledby="t-ar">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>Ar</h3>
+            <p data-en="A desktop widget that controls a Midea air conditioner over the local network: it sits in the corner of the screen and handles power, mode, temperature and fan without reaching for the phone.">Widget de desktop que controla o ar-condicionado Midea pela rede local: fica no canto da tela e liga, desliga, troca modo, temperatura e ventilação sem abrir o celular.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="Talks to the unit directly on the LAN; the cloud is only used at sign-in">Comunicação direta com o aparelho na LAN; a nuvem só é usada no login</li>
+              <li data-en="HTML/CSS interface inside pywebview, frameless and always on top">Interface em HTML/CSS dentro do pywebview, sem moldura e sempre visível</li>
+              <li data-en="Compact and expanded views, off timer, eco and turbo shortcuts">Modos compacto e expandido, timer de desligar e atalhos de eco e turbo</li>
+              <li data-en="Packaged as an .exe with PyInstaller">Empacotado como .exe com PyInstaller</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">asyncio</li><li style="--c:var(--r-rare)">pywebview</li><li style="--c:var(--r-unc)">PyInstaller</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/midea-ar-widget" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-zt" role="tabpanel" aria-labelledby="t-zt">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>Zoom Caption Translator</h3>
+            <p data-en="A Chrome extension that reads Zoom web captions and shows a live translation in a floating overlay over the meeting.">Extensão do Chrome que lê as legendas do Zoom web e mostra a tradução em tempo real num overlay flutuante por cima da reunião.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="MutationObserver that follows captions as they appear">MutationObserver que acompanha as legendas conforme aparecem</li>
+              <li data-en="Free on-device translation with Chrome's Translator API, or OpenAI">Tradução grátis e local com a Translator API do Chrome, ou OpenAI</li>
+              <li data-en="Draggable overlay, popup and options page">Overlay arrastável, popup e página de opções</li>
+              <li data-en="Built in TypeScript with WXT (Manifest V3)">Construída em TypeScript com WXT (Manifest V3)</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">WXT</li><li style="--c:var(--r-unc)">Chrome Extensions</li><li style="--c:var(--r-legend)">OpenAI</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/zoom-caption-translator" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-vh" role="tabpanel" aria-labelledby="t-vh">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>Monitor de vagas</h3>
+            <p data-en="A bot that checks Booking and Airbnb every few minutes and pings Telegram when a new stay shows up for the chosen dates. Built for a real need on a busy weekend.">Robô que consulta Booking e Airbnb a cada poucos minutos e avisa no Telegram quando aparece hospedagem nova para as datas escolhidas. Nasceu de uma necessidade real numa data concorrida.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="Scraping with Playwright, one provider per site">Scraping com Playwright, um provider por site</li>
+              <li data-en="Baseline and diff so only new listings trigger alerts">Baseline e diff para avisar só de vagas novas</li>
+              <li data-en="Telegram alerts plus a warning when a source keeps failing">Alertas no Telegram e aviso quando uma fonte falha várias vezes</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-unc)">Playwright</li><li style="--c:var(--r-legend)">Telegram Bot API</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/vagas-hotel-monitor" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-ec" role="tabpanel" aria-labelledby="t-ec">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>English Coach</h3>
+            <p data-en="An AI English conversation tutor: you speak into the microphone and get grammar corrections, pronunciation scores and vocabulary tips across ten everyday scenarios.">Tutor de conversação em inglês com IA: a pessoa fala pelo microfone e recebe correção de gramática, nota de pronúncia e sugestões de vocabulário, em dez cenários do dia a dia.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en=".NET 9 API with EF Core and PostgreSQL">API em .NET 9 com EF Core e PostgreSQL</li>
+              <li data-en="Voice conversation with OpenAI transcription, GPT and TTS">Conversa por voz com transcrição, GPT e TTS da OpenAI</li>
+              <li data-en="Session summary with a CEFR level estimate">Resumo da sessão com estimativa de nível CEFR</li>
+              <li data-en="Progress dashboard with Recharts, XP, streaks and achievements">Painel de progresso com Recharts, XP, sequências e conquistas</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-legend)">C#</li><li style="--c:var(--r-legend)">.NET</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Tailwind</li><li style="--c:var(--r-epic)">PostgreSQL</li><li style="--c:var(--r-legend)">OpenAI</li><li style="--c:var(--r-unc)">Docker</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/english-coach-ai" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
       <div class="panel quest" id="q-map" role="tabpanel" aria-labelledby="t-map">
         <div class="qbody">
           <div>
@@ -445,6 +642,28 @@ footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel
             <span class="loot" data-en="Rewards">Recompensas</span>
             <ul class="items"><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Material UI</li><li style="--c:var(--r-rare)">Leaflet</li><li style="--c:var(--r-legend)">Django REST</li><li style="--c:var(--r-legend)">Python</li></ul>
             <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/map-tracker" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-ig" role="tabpanel" aria-labelledby="t-ig">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2025, personal project">2025, projeto pessoal</span>
+            <h3>Instagram Follower Checker</h3>
+            <p data-en="A script that lists who you follow on Instagram but doesn't follow you back, with manual sign-in in the browser so it never asks for your password.">Script que mostra quem você segue no Instagram e não te segue de volta, com login manual no navegador para nunca pedir a senha.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="Manual sign-in in a Selenium-driven Chrome">Login manual num Chrome controlado pelo Selenium</li>
+              <li data-en="Session cookies reused in Instaloader to fetch the lists">Cookies reaproveitados no Instaloader para buscar as listas</li>
+              <li data-en="Set difference between followers and following">Diferença entre seguidores e seguindo</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-unc)">Selenium</li><li style="--c:var(--r-common)">Instaloader</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/instagram-follower-checker" data-en="Source code">Código</a></div>
           </div>
         </div>
       </div>
@@ -513,27 +732,33 @@ footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel
       </div>
       <div class="inv-body">
         <ul class="bag" id="bag">
-          <li><button type="button" data-cat="back" data-used="pro">C#</button></li>
-          <li><button type="button" data-cat="back" data-used="pro">.NET</button></li>
-          <li><button type="button" data-cat="back" data-used="pro">ASP.NET Core</button></li>
-          <li><button type="button" data-cat="back" data-used="pai map gdm">Python</button></li>
+          <li><button type="button" data-cat="back" data-used="pro ec">C#</button></li>
+          <li><button type="button" data-cat="back" data-used="pro ec">.NET</button></li>
+          <li><button type="button" data-cat="back" data-used="pro ec">ASP.NET Core</button></li>
+          <li><button type="button" data-cat="back" data-used="pai map gdm ar vh ig">Python</button></li>
           <li><button type="button" data-cat="back" data-used="pai">FastAPI</button></li>
           <li><button type="button" data-cat="back" data-used="map gdm">Django REST</button></li>
-          <li><button type="button" data-cat="back" data-used="pro pai map gdm">REST APIs</button></li>
+          <li><button type="button" data-cat="back" data-used="pro pai map gdm eld cv ec">REST APIs</button></li>
           <li><button type="button" data-cat="back" data-used="pro"><span data-en="Micro&shy;services">Micros&shy;servi&shy;ços</span></button></li>
-          <li><button type="button" data-cat="ui" data-used="pro pai map pl">React</button></li>
+          <li><button type="button" data-cat="back" data-used="eld ilha">Node.js</button></li>
+          <li><button type="button" data-cat="back" data-used="eld ilha">WebSocket</button></li>
+          <li><button type="button" data-cat="back" data-used="pai frs cv zt ec"><span data-en="LLMs and generative AI">LLMs e IA generativa</span></button></li>
+          <li><button type="button" data-cat="ui" data-used="pro pai map pl eld frs ec">React</button></li>
           <li><button type="button" data-cat="ui" data-used="pro gdm">Angular</button></li>
-          <li><button type="button" data-cat="ui" data-used="pro pai map gdm">TypeScript</button></li>
-          <li><button type="button" data-cat="ui" data-used="pro pl">JavaScript</button></li>
-          <li><button type="button" data-cat="ui" data-used="pai">Next.js</button></li>
-          <li><button type="button" data-cat="ui" data-used="pai">Tailwind</button></li>
+          <li><button type="button" data-cat="ui" data-used="pro pai map gdm eld frs cv zt ec">TypeScript</button></li>
+          <li><button type="button" data-cat="ui" data-used="pro pl ilha">JavaScript</button></li>
+          <li><button type="button" data-cat="ui" data-used="pai frs cv">Next.js</button></li>
+          <li><button type="button" data-cat="ui" data-used="pai frs cv ec">Tailwind</button></li>
           <li><button type="button" data-cat="ui" data-used="map">Material UI</button></li>
+          <li><button type="button" data-cat="ui" data-used="eld frs ilha">Three.js</button></li>
           <li><button type="button" data-cat="data" data-used="pro">SQL Server</button></li>
-          <li><button type="button" data-cat="data" data-used="pro pai">PostgreSQL</button></li>
-          <li><button type="button" data-cat="infra" data-used="pro pai map gdm pl">Git</button></li>
-          <li><button type="button" data-cat="infra" data-used="pro pai">Docker</button></li>
+          <li><button type="button" data-cat="data" data-used="pro pai ec">PostgreSQL</button></li>
+          <li><button type="button" data-cat="data" data-used="eld cv">SQLite</button></li>
+          <li><button type="button" data-cat="data" data-used="cv">Prisma</button></li>
+          <li><button type="button" data-cat="infra" data-used="pro pai map gdm pl eld frs ilha cv ar zt vh ec ig">Git</button></li>
+          <li><button type="button" data-cat="infra" data-used="pro pai eld ec">Docker</button></li>
           <li><button type="button" data-cat="infra" data-used="pro">CI/CD</button></li>
-          <li><button type="button" data-cat="infra" data-used="pai">Playwright</button></li>
+          <li><button type="button" data-cat="infra" data-used="pai eld vh">Playwright</button></li>
         </ul>
         <aside class="card" id="item-card" aria-live="polite">
           <div class="card-icon" id="card-icon"></div>
@@ -686,7 +911,7 @@ const CAT={
   ui:{c:'--r-rare',pt:'Interface',en:'Interface',d:'M0 1h8v6H0zM1 3v3h6V3z'},
   data:{c:'--r-epic',pt:'Dados',en:'Data',d:'M2 0h4v1h1v2H6v2H5v2H3V5H2V3H1V1h1z'},
   infra:{c:'--r-unc',pt:'Infra',en:'Infra',d:'M3 0h2v1h1v1h1v1h1v2H7v1H6v1H5v1H3V7H2V6H1V5H0V3h1V2h1V1h1zM3 3v2h2V3z'}};
-const USED={pro:['Trabalho profissional','Professional work'],pai:['Personal AI','Personal AI'],map:['Map Tracker','Map Tracker'],gdm:['GDM ERP','GDM ERP'],pl:['Playlistfy','Playlistfy']};
+const USED={pro:['Trabalho profissional','Professional work'],pai:['Personal AI','Personal AI'],map:['Map Tracker','Map Tracker'],gdm:['GDM ERP','GDM ERP'],pl:['Playlistfy','Playlistfy'],eld:['Eldervale Online','Eldervale Online'],frs:['AI Freestyle','AI Freestyle'],ilha:['Ilha Náufraga','Ilha Náufraga'],cv:['Curriculum Generator','Curriculum Generator'],ar:['Ar','Ar'],zt:['Zoom Caption Translator','Zoom Caption Translator'],vh:['Monitor de vagas','Monitor de vagas'],ec:['English Coach','English Coach'],ig:['Instagram Follower Checker','Instagram Follower Checker']};
 const icon=k=>`<svg viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="${CAT[k].d}"/></svg>`;
 const slots=[...document.querySelectorAll('#bag button')];
 let current=slots[0];
