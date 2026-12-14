@@ -183,7 +183,7 @@ h2 small{display:block;font:400 1rem/1.4 var(--body);color:var(--muted);margin-t
 
 /* quest log: list of quests + the selected one in detail */
 .log{display:grid;gap:1.5rem;align-items:start}
-@media (min-width:60rem){.log{grid-template-columns:17rem 1fr}.log .quest{grid-column:2}.qlist{grid-row:1 / span 13}}
+@media (min-width:60rem){.log{grid-template-columns:17rem 1fr}.log .quest{grid-column:2}.qlist{grid-row:1 / span 17}}
 .qlist{padding:.6rem;display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:thin}
 @media (min-width:60rem){.qlist{flex-direction:column;position:sticky;top:5.5rem;max-height:calc(100vh - 7rem);overflow-y:auto}}
 .qlist button{all:unset;box-sizing:border-box;cursor:pointer;flex:0 0 auto;display:grid;gap:.2rem;padding:.75rem .9rem .75rem 1.6rem;position:relative;min-height:3.5rem}
@@ -392,6 +392,10 @@ footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel
     <div class="log">
       <div class="panel qlist" role="tablist" aria-label="Missões" data-en-aria="Quests">
         <button role="tab" id="t-pai" aria-controls="q-pai"><b>Personal AI</b><span><span data-en="Main quest">Missão principal</span>, 2026</span></button>
+        <button role="tab" id="t-gol" aria-controls="q-gol"><b data-en="Is it a scam?">É golpe?</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-dsc" aria-controls="q-dsc"><b>Descomplica</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-rx" aria-controls="q-rx"><b data-en="Statement X-Ray">Raio-X do Extrato</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
+        <button role="tab" id="t-lab" aria-controls="q-lab"><b data-en="AI Lab">Laboratório de IA</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
         <button role="tab" id="t-eld" aria-controls="q-eld"><b>Eldervale Online</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
         <button role="tab" id="t-frs" aria-controls="q-frs"><b>AI Freestyle</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
         <button role="tab" id="t-ilha" aria-controls="q-ilha"><b>Ilha Náufraga</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
@@ -431,6 +435,106 @@ footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel
               <a class="btn" href="https://github.com/guilhermemiserski/personal-ai" data-en="Source code">Código</a>
             </div>
             <p class="note" data-en="Hosted on a free plan: the first visit can take up to a minute to wake up.">Hospedado em plano gratuito: o primeiro acesso pode levar até um minuto para acordar.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-gol" role="tabpanel" aria-labelledby="t-gol">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3 data-en="Is it a scam?">É golpe?</h3>
+            <p data-en="Paste a suspicious message or send a WhatsApp screenshot and find out, in plain language, how risky it is, the red flags and what to do next. Built for people who have no one to ask in the moment, like older relatives.">Cole uma mensagem suspeita ou mande o print do WhatsApp e descubra, em linguagem simples, o risco, os sinais de alerta e o que fazer. Feito para quem não tem a quem perguntar na hora, como pais e avós.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="Two layers: deterministic link checks (fake bank domains, URL shorteners) plus Claude reading text and images">Duas camadas: checagem determinística de links (domínio falso de banco, encurtadores) e o Claude lendo texto e imagem</li>
+              <li data-en="Prompt-injection defence: the analysed message is treated as data, and an attempt to command the AI becomes a red flag">Defesa contra prompt injection: a mensagem analisada é tratada como dado, e tentar dar ordens à IA vira sinal de golpe</li>
+              <li data-en="Structured outputs so the interface always gets a valid risk level">Structured outputs para a interface sempre receber um nível de risco válido</li>
+              <li data-en="Accessible Streamlit interface: large text, traffic-light colours, numbered steps">Interface em Streamlit acessível: letra grande, cores de semáforo e passos numerados</li>
+              <li data-en="Rule tests, plus end-to-end UI tests that caught a lost-first-click bug">Testes das regras e testes de ponta a ponta da interface, que acharam um bug de clique perdido</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">Claude API</li><li style="--c:var(--r-legend)" data-en="Vision">Visão</li><li style="--c:var(--r-rare)">Streamlit</li><li style="--c:var(--r-epic)">Pydantic</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/detector-de-golpes" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-dsc" role="tabpanel" aria-labelledby="t-dsc">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3>Descomplica</h3>
+            <p data-en="Upload a contract or a letter from the bank or social security and understand it in plain Portuguese: what it says, what you need to do and by when, fees and fines, and clauses that may be abusive under consumer law. Then chat with the document.">Envie um contrato ou uma carta do banco ou do INSS e entenda em português simples: o que diz, o que você precisa fazer e até quando, multas e taxas, e cláusulas que podem ser abusivas pelo Código de Defesa do Consumidor. Depois, converse com o documento.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="PDFs read natively by the model, with no extraction library">PDF lido direto pelo modelo, sem biblioteca de extração</li>
+              <li data-en="Chat answers cite the exact passage and page, so they can be checked">Respostas do chat citam o trecho e a página exatos, para poderem ser conferidas</li>
+              <li data-en="Prompt caching: follow-up questions reread the PDF at about 10% of the cost">Prompt caching: as perguntas seguintes releem o PDF por cerca de 10% do custo</li>
+              <li data-en="Nested structured outputs for deadlines, fees and warnings">Structured outputs aninhados para prazos, multas e alertas</li>
+              <li data-en="Responsible wording: “may be abusive”, pointing to consumer-protection services, never legal advice">Linguagem responsável: "pode ser abusiva", indicação de Procon e Defensoria, nunca aconselhamento jurídico</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">Claude API</li><li style="--c:var(--r-legend)" data-en="Citations">Citações</li><li style="--c:var(--r-legend)">Prompt caching</li><li style="--c:var(--r-rare)">Streamlit</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/descomplica-documentos" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-rx" role="tabpanel" aria-labelledby="t-rx">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
+            <h3 data-en="Statement X-Ray">Raio-X do Extrato</h3>
+            <p data-en="Upload your bank's CSV and find the subscriptions you forgot you pay for, with what each one costs per year, spending by category and personalised tips.">Envie o CSV do banco e descubra as assinaturas que você esqueceu que paga, quanto cada uma custa por ano, os gastos por categoria e dicas personalizadas.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="Recurring-charge detection as a tested algorithm, no AI: same merchant, stable amount, once a month">Detecção de cobranças recorrentes por algoritmo testado, sem IA: mesmo lugar, valor estável, uma vez por mês</li>
+              <li data-en="Parser for messy real bank exports: account or card, comma or semicolon, Brazilian number format, latin-1">Leitor de exportações reais e bagunçadas: conta ou cartão, vírgula ou ponto e vírgula, número no formato brasileiro, latin-1</li>
+              <li data-en="Privacy by design: the AI only sees merchant names, then aggregated totals">Privacidade por design: a IA só vê nomes de estabelecimentos e, depois, totais agregados</li>
+              <li data-en="Token savings: 232 transactions become 16 unique names in one call">Economia de tokens: 232 transações viram 16 nomes únicos em uma chamada</li>
+              <li data-en="Graceful degradation: subscriptions still show if the API is down">Degradação graciosa: as assinaturas continuam aparecendo se a API cair</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">Claude API</li><li style="--c:var(--r-rare)">Streamlit</li><li style="--c:var(--r-epic)">CSV</li><li style="--c:var(--r-epic)">Pydantic</li></ul>
+            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/raio-x-financeiro" data-en="Source code">Código</a></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel quest" id="q-lab" role="tabpanel" aria-labelledby="t-lab">
+        <div class="qbody">
+          <div>
+            <span class="tag side" data-en="Side quest">Missão secundária</span>
+            <span class="qmeta" data-en="2026, 4 study repositories">2026, 4 repositórios de estudo</span>
+            <h3 data-en="AI Lab">Laboratório de IA</h3>
+            <p data-en="Four small repositories, each covering one core piece of AI engineering without hiding it behind a framework. Every README ends with what you can learn from reading the code.">Quatro repositórios pequenos, cada um sobre uma peça central da engenharia de IA, sem esconder nada atrás de framework. Todo README termina com o que dá para aprender lendo o código.</p>
+            <h4 data-en="What I did">O que eu fiz</h4>
+            <ul class="did">
+              <li data-en="Fine-tuning: Claude generates balanced synthetic data and a Qwen 0.5B model is trained with QLoRA (TRL and PEFT)">Fine-tuning: o Claude gera dados sintéticos balanceados e um Qwen 0.5B é treinado com QLoRA (TRL e PEFT)</li>
+              <li data-en="RAG from scratch: chunking, multilingual embeddings, NumPy vector search and Hit@k/MRR metrics (Hit@4 = 1.00)">RAG do zero: chunking, embeddings multilíngues, busca vetorial em NumPy e métricas Hit@k/MRR (Hit@4 = 1,00)</li>
+              <li data-en="Text-to-SQL agent with a hand-written tool-use loop, a read-only database and the same tools served over MCP">Agente text-to-SQL com loop de tool use escrito à mão, banco somente leitura e as mesmas ferramentas servidas via MCP</li>
+              <li data-en="Evals: compares prompts and models with a dataset, an LLM judge with structured outputs and a report">Evals: compara prompts e modelos com dataset, juiz LLM com structured outputs e relatório</li>
+            </ul>
+          </div>
+          <div class="side">
+            <span class="loot" data-en="Rewards">Recompensas</span>
+            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">QLoRA</li><li style="--c:var(--r-legend)">RAG</li><li style="--c:var(--r-legend)">MCP</li><li style="--c:var(--r-legend)">Hugging Face</li><li style="--c:var(--r-epic)">NumPy</li><li style="--c:var(--r-epic)">SQLite</li></ul>
+            <div class="qlinks">
+              <a class="btn" href="https://github.com/guilhermemiserski/llm-distill-finetune">Fine-tuning</a>
+              <a class="btn" href="https://github.com/guilhermemiserski/rag-do-zero">RAG</a>
+              <a class="btn" href="https://github.com/guilhermemiserski/agente-sql-mcp" data-en="Agent + MCP">Agente + MCP</a>
+              <a class="btn" href="https://github.com/guilhermemiserski/llm-evals-judge">Evals</a>
+            </div>
           </div>
         </div>
       </div>
@@ -735,14 +839,18 @@ footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel
           <li><button type="button" data-cat="back" data-used="pro ec">C#</button></li>
           <li><button type="button" data-cat="back" data-used="pro ec">.NET</button></li>
           <li><button type="button" data-cat="back" data-used="pro ec">ASP.NET Core</button></li>
-          <li><button type="button" data-cat="back" data-used="pai map gdm ar vh ig">Python</button></li>
+          <li><button type="button" data-cat="back" data-used="pai gol dsc rx lab map gdm ar vh ig">Python</button></li>
           <li><button type="button" data-cat="back" data-used="pai">FastAPI</button></li>
           <li><button type="button" data-cat="back" data-used="map gdm">Django REST</button></li>
           <li><button type="button" data-cat="back" data-used="pro pai map gdm eld cv ec">REST APIs</button></li>
           <li><button type="button" data-cat="back" data-used="pro"><span data-en="Micro&shy;services">Micros&shy;servi&shy;ços</span></button></li>
           <li><button type="button" data-cat="back" data-used="eld ilha">Node.js</button></li>
           <li><button type="button" data-cat="back" data-used="eld ilha">WebSocket</button></li>
-          <li><button type="button" data-cat="back" data-used="pai frs cv zt ec"><span data-en="LLMs and generative AI">LLMs e IA generativa</span></button></li>
+          <li><button type="button" data-cat="back" data-used="pai gol dsc rx lab frs cv zt ec"><span data-en="LLMs and generative AI">LLMs e IA generativa</span></button></li>
+          <li><button type="button" data-cat="back" data-used="gol dsc rx lab">Claude API</button></li>
+          <li><button type="button" data-cat="back" data-used="lab">RAG</button></li>
+          <li><button type="button" data-cat="back" data-used="lab">Fine-tuning (QLoRA)</button></li>
+          <li><button type="button" data-cat="back" data-used="lab"><span data-en="AI agents and MCP">Agentes de IA e MCP</span></button></li>
           <li><button type="button" data-cat="ui" data-used="pro pai map pl eld frs ec">React</button></li>
           <li><button type="button" data-cat="ui" data-used="pro gdm">Angular</button></li>
           <li><button type="button" data-cat="ui" data-used="pro pai map gdm eld frs cv zt ec">TypeScript</button></li>
@@ -750,12 +858,13 @@ footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel
           <li><button type="button" data-cat="ui" data-used="pai frs cv">Next.js</button></li>
           <li><button type="button" data-cat="ui" data-used="pai frs cv ec">Tailwind</button></li>
           <li><button type="button" data-cat="ui" data-used="map">Material UI</button></li>
+          <li><button type="button" data-cat="ui" data-used="gol dsc rx">Streamlit</button></li>
           <li><button type="button" data-cat="ui" data-used="eld frs ilha">Three.js</button></li>
           <li><button type="button" data-cat="data" data-used="pro">SQL Server</button></li>
           <li><button type="button" data-cat="data" data-used="pro pai ec">PostgreSQL</button></li>
-          <li><button type="button" data-cat="data" data-used="eld cv">SQLite</button></li>
+          <li><button type="button" data-cat="data" data-used="eld cv lab">SQLite</button></li>
           <li><button type="button" data-cat="data" data-used="cv">Prisma</button></li>
-          <li><button type="button" data-cat="infra" data-used="pro pai map gdm pl eld frs ilha cv ar zt vh ec ig">Git</button></li>
+          <li><button type="button" data-cat="infra" data-used="pro pai gol dsc rx lab map gdm pl eld frs ilha cv ar zt vh ec ig">Git</button></li>
           <li><button type="button" data-cat="infra" data-used="pro pai eld ec">Docker</button></li>
           <li><button type="button" data-cat="infra" data-used="pro">CI/CD</button></li>
           <li><button type="button" data-cat="infra" data-used="pai eld vh">Playwright</button></li>
@@ -911,7 +1020,7 @@ const CAT={
   ui:{c:'--r-rare',pt:'Interface',en:'Interface',d:'M0 1h8v6H0zM1 3v3h6V3z'},
   data:{c:'--r-epic',pt:'Dados',en:'Data',d:'M2 0h4v1h1v2H6v2H5v2H3V5H2V3H1V1h1z'},
   infra:{c:'--r-unc',pt:'Infra',en:'Infra',d:'M3 0h2v1h1v1h1v1h1v2H7v1H6v1H5v1H3V7H2V6H1V5H0V3h1V2h1V1h1zM3 3v2h2V3z'}};
-const USED={pro:['Trabalho profissional','Professional work'],pai:['Personal AI','Personal AI'],map:['Map Tracker','Map Tracker'],gdm:['GDM ERP','GDM ERP'],pl:['Playlistfy','Playlistfy'],eld:['Eldervale Online','Eldervale Online'],frs:['AI Freestyle','AI Freestyle'],ilha:['Ilha Náufraga','Ilha Náufraga'],cv:['Curriculum Generator','Curriculum Generator'],ar:['Ar','Ar'],zt:['Zoom Caption Translator','Zoom Caption Translator'],vh:['Monitor de vagas','Monitor de vagas'],ec:['English Coach','English Coach'],ig:['Instagram Follower Checker','Instagram Follower Checker']};
+const USED={pro:['Trabalho profissional','Professional work'],pai:['Personal AI','Personal AI'],gol:['É golpe?','Is it a scam?'],dsc:['Descomplica','Descomplica'],rx:['Raio-X do Extrato','Statement X-Ray'],lab:['Laboratório de IA','AI Lab'],map:['Map Tracker','Map Tracker'],gdm:['GDM ERP','GDM ERP'],pl:['Playlistfy','Playlistfy'],eld:['Eldervale Online','Eldervale Online'],frs:['AI Freestyle','AI Freestyle'],ilha:['Ilha Náufraga','Ilha Náufraga'],cv:['Curriculum Generator','Curriculum Generator'],ar:['Ar','Ar'],zt:['Zoom Caption Translator','Zoom Caption Translator'],vh:['Monitor de vagas','Monitor de vagas'],ec:['English Coach','English Coach'],ig:['Instagram Follower Checker','Instagram Follower Checker']};
 const icon=k=>`<svg viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="${CAT[k].d}"/></svg>`;
 const slots=[...document.querySelectorAll('#bag button')];
 let current=slots[0];
