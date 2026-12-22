@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://guilhermemiserski.github.io/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ficha de personagem em pixel art de Guilherme Miserski, desenvolvedor full stack">
+<meta property="og:image:alt" content="Guilherme Miserski, desenvolvedor full stack .NET e React">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="profile:first_name" content="Guilherme">
@@ -33,1063 +33,434 @@
 "sameAs":["https://www.linkedin.com/in/guilhermemiserski/","https://github.com/guilhermemiserski"],
 "knowsAbout":["C#",".NET","ASP.NET Core","React","Angular","TypeScript","JavaScript","Python","REST APIs","Microservices","SQL Server","PostgreSQL","Docker","CI/CD"]}
 </script>
-<meta name="theme-color" content="#15120E">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Cpath fill='%23F2C14E' d='M3 0h2v1h1v2h2v2H6v2H5v1H3V7H2V5H0V3h2V1h1z'/%3E%3Cpath fill='%2315120E' d='M3 3h2v2H3z'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#1B2027">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317443A'/%3E%3Ctext x='16' y='21.5' font-family='sans-serif' font-weight='600' font-size='15' fill='white' text-anchor='middle'%3EGM%3C/text%3E%3C/svg%3E">
 <script>
 (()=>{let t;try{t=localStorage.getItem('theme')}catch(e){}
 document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')})()
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('typing')
 </script>
-<link rel="preload" href="fonts/pixelify-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/ibm-plex-sans.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* self-hosted fonts (SIL Open Font License), latin subset */
-@font-face{font-family:"Pixelify Sans";src:url(fonts/pixelify-sans.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* self-hosted font (SIL Open Font License), latin subset */
 @font-face{font-family:"IBM Plex Sans";src:url(fonts/ibm-plex-sans.woff2) format("woff2");font-weight:400 600;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
-:root{
-  --bg:#15120E; --panel:#211C16; --panel-2:#2B241C; --line:#5E4B30; --hi:rgba(255,236,200,.06); --drop:#080604;
-  --text:#F1E8D6; --muted:#B5A68B; --gold:#F2C14E; --on-gold:#2A1E05;
-  --xp:#6BD36B;
-  --r-common:#9AA3B5; --r-rare:#4EA8F2; --r-epic:#A77BF3; --r-legend:#F2C14E; --r-unc:#6BD36B;
-  --pixel:"Pixelify Sans",ui-monospace,monospace; --body:"IBM Plex Sans",system-ui,sans-serif;
-  --px:4px;
-  color-scheme:dark;
-}
-:root[data-theme="light"]{
-  --bg:#EADCB8; --panel:#FBF3DC; --panel-2:#F2E4C0; --line:#5B3E22; --hi:rgba(255,255,255,.6); --drop:rgba(91,62,34,.4);
-  --text:#2B1F14; --muted:#6A5440; --gold:#A8701A; --on-gold:#FFF8E6;
-  --xp:#3E8E3E;
-  --r-common:#6F7684; --r-rare:#2A6FB0; --r-epic:#7A4FC9; --r-legend:#A8701A; --r-unc:#3E8E3E;
-  color-scheme:light;
-}
-
+:root{--bg:#fff;--soft:#EFF4F2;--line:#CFDAD6;--text:#182521;--muted:#53645E;--accent:#17604F;--on:#fff;color-scheme:light}
+:root[data-theme="dark"]{--bg:#142420;--soft:#1C302B;--line:#35504A;--text:#E8F0ED;--muted:#A3B8B1;--accent:#86CDB8;--on:#10211C;color-scheme:dark}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden;
-  background-image:radial-gradient(var(--hi) 1px,transparent 1.5px);background-size:22px 22px}
-a{color:inherit}
-img{max-width:100%;display:block}
-:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
-::selection{background:var(--gold);color:var(--on-gold)}
-.wrap{max-width:70rem;margin:0 auto;padding-inline:1rem}
-@media (min-width:48rem){.wrap{padding-inline:2rem}}
-h1,h2,h3{font-family:var(--pixel);font-weight:600;letter-spacing:.01em}
+html{scroll-behavior:smooth;scroll-padding-top:4rem}
+body{background:var(--bg);color:var(--text);font:400 1.0625rem/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+ul,ol{list-style:none;padding:0}
+img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:72rem;margin-inline:auto;padding-inline:1.25rem}
+h1,h2,h3{font-weight:600;line-height:1.15;text-wrap:balance}
+.skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;z-index:9;background:var(--bg);padding:.5rem 1rem}
 
-/* pixel frame: borders drawn with offset shadows leave the corners notched */
-.panel{position:relative;background:var(--panel);margin:var(--px);
-  box-shadow:0 calc(var(--px) * -1) 0 0 var(--line),0 var(--px) 0 0 var(--line),calc(var(--px) * -1) 0 0 0 var(--line),var(--px) 0 0 0 var(--line),
-    inset 0 var(--px) 0 0 var(--hi),0 calc(var(--px) * 3) 0 0 var(--drop)}
-.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:3rem;padding:0 1.3rem;margin:var(--px);text-decoration:none;cursor:pointer;border:0;
-  font:600 1.05rem/1 var(--pixel);color:var(--text);background:var(--panel-2);
-  box-shadow:0 -4px 0 0 var(--line),0 4px 0 0 var(--line),-4px 0 0 0 var(--line),4px 0 0 0 var(--line),inset 0 -4px 0 0 rgba(0,0,0,.18),0 8px 0 0 var(--drop);
-  transition:transform .08s,box-shadow .08s}
-.btn:hover{background:color-mix(in srgb,var(--panel-2) 80%,var(--gold))}
-.btn:active{transform:translateY(4px);box-shadow:0 -4px 0 0 var(--line),0 4px 0 0 var(--line),-4px 0 0 0 var(--line),4px 0 0 0 var(--line),inset 0 4px 0 0 rgba(0,0,0,.18),0 4px 0 0 var(--drop)}
-.btn.gold{background:var(--gold);color:var(--on-gold)}
-.btn.gold:hover{background:color-mix(in srgb,var(--gold) 85%,#fff)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;min-height:4rem;gap:.25rem}
+.logo{margin-right:auto;font-weight:600;color:var(--text);text-decoration:none;white-space:nowrap}
+.menu{display:none}
+.menu a{padding:.6rem .75rem;color:var(--muted);text-decoration:none}
+.menu a:hover,.menu a[aria-current]{color:var(--accent)}
+.top button{font:inherit;font-weight:600;color:var(--text);background:none;border:0;cursor:pointer;min-width:2.75rem;height:2.75rem;display:grid;place-items:center}
+.top button:hover{color:var(--accent)}
+.top svg{width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+[data-theme="dark"] .moon,[data-theme="light"] .sun{display:none}
 
-/* ---------- top bar ---------- */
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
-  border-bottom:var(--px) solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:.25rem;min-height:3.75rem}
-.logo{font:700 clamp(1.05rem,3.6vw,1.25rem)/1 var(--pixel);white-space:nowrap;text-decoration:none;margin-right:auto;padding-block:.8rem;display:flex;align-items:center;gap:.5rem}
-.logo svg{width:1.3rem;height:1.3rem}
-.menu{display:none;gap:.1rem;margin-right:.75rem}
-.menu a{padding:.65rem .7rem;text-decoration:none;font:400 1rem/1 var(--pixel);color:var(--muted)}
-.menu a:hover{color:var(--gold)}
-@media (min-width:56rem){.menu{display:flex}}
-.top button{all:unset;cursor:pointer;display:grid;place-items:center;min-width:2.75rem;height:2.75rem;font:700 .95rem/1 var(--pixel)}
-.top button:hover{color:var(--gold)}
-.top button:focus-visible{outline:3px solid var(--gold)}
-.top button svg{width:1.25rem;height:1.25rem}
-:root[data-theme="dark"] .i-moon,:root[data-theme="light"] .i-sun{display:none}
+.hero{padding-block:4rem;display:grid;gap:3rem}
+h1{font-size:clamp(2.6rem,7vw,4.75rem);letter-spacing:-.035em;line-height:1}
+.role{margin-top:1rem;font-size:clamp(1.2rem,2.4vw,1.5rem);color:var(--accent);line-height:1.35}
+.say{margin-top:1.5rem;max-width:36rem;font-size:1.2rem;line-height:1.55}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;min-height:3rem;padding:0 1.35rem;border:1px solid var(--accent);border-radius:4px;font-weight:600;text-decoration:none}
+.btn.main{background:var(--accent);color:var(--on)}
+.btn:hover{background:var(--soft)}.btn.main:hover{background:color-mix(in srgb,var(--accent) 86%,var(--text))}
+.facts{background:var(--soft);padding:1.5rem;display:grid;gap:1.1rem;align-self:end;border-radius:4px}
+.facts dt{color:var(--muted);font-size:.95rem}.facts dd{margin:0;font-weight:600}
 
-/* ---------- character sheet ---------- */
-.sheet{padding-block:3rem 4rem;display:grid;gap:1.5rem}
-@media (min-width:60rem){.sheet{grid-template-columns:20rem 1fr;align-items:start;padding-block:4.5rem 5rem}}
-.portrait{padding:1.25rem;text-align:center}
-.sprite{width:100%;max-width:15rem;margin:0 auto;aspect-ratio:1;display:block;
-  background:radial-gradient(circle at 50% 60%,color-mix(in srgb,var(--gold) 22%,transparent),transparent 65%)}
-.portrait{cursor:pointer}
-.portrait .sprite{overflow:visible}
-.spark{fill:var(--gold);opacity:0}
-@media (prefers-reduced-motion:no-preference){
-  .sprite .hero{animation:bob 1.2s steps(2) infinite}
-  @keyframes bob{50%{transform:translateY(-.5px)}}
-  .portrait:hover .sprite .hero,.portrait.poke .sprite .hero{animation:hop .6s steps(6) infinite}
-  @keyframes hop{0%,100%{transform:translateY(0)}25%{transform:translateY(-1px)}50%{transform:translateY(-1.5px) rotate(-3deg)}75%{transform:translateY(-.5px) rotate(2deg)}}
-  .portrait:hover .screen,.portrait.poke .screen{animation:blink-screen .3s steps(2) infinite}
-  @keyframes blink-screen{50%{fill:var(--gold)}}
-  .portrait:hover .spark,.portrait.poke .spark{animation:spark .6s steps(3) infinite}
-  .portrait:hover .spark:nth-of-type(2),.portrait.poke .spark:nth-of-type(2){animation-delay:.2s}
-  .portrait:hover .spark:nth-of-type(3),.portrait.poke .spark:nth-of-type(3){animation-delay:.4s}
-  @keyframes spark{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-2px)}}
+section{padding-block:3.5rem;border-top:1px solid var(--line)}
+section>.wrap{display:grid;gap:2rem}
+section>.wrap>*{min-width:0}
+h2{font-size:1.75rem;letter-spacing:-.015em}
+.lead{font-size:1.2rem;max-width:42rem}
+.muted{color:var(--muted)}
+
+.jobs{display:grid;gap:1.75rem}
+.jobs li{display:grid;gap:.15rem}
+.jobs h3{font-size:1.25rem}
+.jobs time{color:var(--muted)}
+.worked{margin-top:2.25rem;max-width:42rem}
+
+.feat{display:grid;gap:1.25rem;padding-bottom:2.5rem;margin-bottom:2.5rem;border-bottom:1px solid var(--line)}
+.feat img{width:100%;border:1px solid var(--line);border-radius:4px}
+.feat h3{font-size:1.6rem;letter-spacing:-.01em}
+.feat p{margin-top:.7rem;max-width:42rem}
+.stack{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;margin-top:1rem;color:var(--muted);font-size:.95rem}
+.links{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;margin-top:.6rem;font-weight:600}
+.links a{padding-block:.4rem}
+.feat .note{font-size:.9rem;color:var(--muted);margin-top:.3rem}
+summary{cursor:pointer}
+.feat summary{font-weight:600;color:var(--accent);padding-block:.4rem;width:fit-content}
+.did{display:grid;gap:.45rem;margin-top:.6rem;max-width:44rem}
+.did li{padding-left:1.1rem;position:relative}
+.did li::before{content:"";position:absolute;left:0;top:.72em;width:.45rem;height:1px;background:var(--accent)}
+.more{font-size:1.25rem;margin-bottom:.75rem}
+.row{border-top:1px solid var(--line)}.row:last-child{border-bottom:1px solid var(--line)}
+.row summary{display:flex;gap:1rem;align-items:center;padding:.85rem 0;list-style:none}
+.row summary::-webkit-details-marker{display:none}
+.row summary::after{content:"";width:.55rem;height:.55rem;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);margin-right:.35rem}
+.row[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+.row summary:hover .nm{color:var(--accent)}
+.nm{font-weight:600;margin-right:auto}.yr{color:var(--muted);font-variant-numeric:tabular-nums}
+.in{padding:.25rem 0 1.75rem;max-width:44rem}
+.lbl{display:block;font-weight:600;margin-top:1.1rem}
+
+.tech{display:grid;gap:1.5rem}
+.tech dt{color:var(--muted)}
+.tech dd{margin:.15rem 0 0;max-width:44rem}
+.tech b{font-weight:600}
+.edu h3{font-size:1.25rem}
+.certs{margin-top:.6rem;display:grid;gap:.35rem}
+.edu h3+p{margin-top:.2rem}.edu .c{margin-top:2rem}
+
+.contact{background:var(--soft)}
+.contact h2{font-size:clamp(1.75rem,4vw,2.4rem)}
+.ways{display:grid;gap:1rem;margin-top:1.75rem}
+.ways span{display:block;color:var(--muted);font-size:.95rem}
+.ways a{font-weight:600;overflow-wrap:anywhere;display:inline-block;padding-block:.3rem}
+footer{padding-block:2rem;color:var(--muted);font-size:.95rem}
+
+@media (min-width:56rem){
+  .menu{display:flex;margin-right:.75rem}
+  .wrap{padding-inline:2rem}
+  .hero{grid-template-columns:1fr 19rem;padding-block:6.5rem 5.5rem;gap:4rem}
+  section{padding-block:5rem}
+  section>.wrap{grid-template-columns:13rem 1fr;gap:3rem}
+  .jobs li{grid-template-columns:13rem 1fr;column-gap:2rem}
+  .jobs time{grid-row:1/3}.jobs li>:not(time){grid-column:2}
+  .feat:not(.plain){grid-template-columns:1.1fr 1fr;column-gap:2.25rem}
+  .feat details{grid-column:1/-1}
+  .tech>div{display:grid;grid-template-columns:13rem 1fr;gap:2rem}.tech dd{margin:0}
+  .ways{grid-template-columns:auto auto auto;justify-content:start;column-gap:3rem}
 }
-.level{display:flex;justify-content:space-between;align-items:baseline;margin-top:1rem;font-family:var(--pixel)}
-.level b{font-size:1.6rem;color:var(--gold)}
-.level > span{font-size:.9rem;color:var(--muted)}
-.bar{height:16px;margin-top:.5rem;background:var(--panel-2);box-shadow:0 0 0 3px var(--line);position:relative}
-.bar i{position:absolute;inset:0;width:var(--v,0%);background:repeating-linear-gradient(90deg,var(--c) 0 10px,color-mix(in srgb,var(--c) 80%,#000) 10px 12px)}
-.bar-label{display:flex;justify-content:space-between;margin-top:.45rem;font:400 .85rem/1.2 var(--pixel);color:var(--muted)}
-@media (max-width:59.99rem){
-  .portrait{display:grid;grid-template-columns:6.5rem 1fr;column-gap:1.1rem;align-items:center;text-align:left;padding:1rem}
-  .portrait .sprite{grid-row:1 / 4;max-width:6.5rem}
-  .portrait .level{margin-top:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--base:#1B2027;--a:#4A5A70;--b:#8FA3BC;--c:#2F6FB0;--ad:#A9CBF0;--al:#24517F;--lb:#E6EAF0}
+
+:root[data-theme="dark"]{--bg:var(--base);--text:#fff;--muted:color-mix(in srgb,#fff 80%,var(--base));--accent:var(--ad);--on:var(--base);
+ --pane:color-mix(in srgb,var(--base) 72%,transparent);--tile:rgba(255,255,255,.07);--edge:rgba(255,255,255,.22);--shine:rgba(255,255,255,.35);--line:rgba(255,255,255,.18);--soft:rgba(255,255,255,.12);--shade:rgba(0,0,0,.35)}
+:root[data-theme="light"]{--bg:var(--lb);--text:color-mix(in srgb,var(--base) 80%,#000);--muted:color-mix(in srgb,var(--base) 88%,#fff);--accent:var(--al);--on:#fff;
+ --pane:rgba(255,255,255,0.74);--tile:rgba(255,255,255,.45);--edge:rgba(255,255,255,.9);--shine:#fff;--line:color-mix(in srgb,var(--base) 18%,transparent);--soft:rgba(255,255,255,.6);--shade:color-mix(in srgb,var(--base) 22%,transparent)}
+
+html{scroll-padding-top:6rem}
+.bg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:var(--bg)}
+.bg i{position:absolute;border-radius:50%}
+.bg i:nth-child(1){width:46rem;height:46rem;right:-9rem;top:-13rem;background:linear-gradient(200deg,var(--b),var(--a) 70%)}
+.bg i:nth-child(2){width:34rem;height:34rem;left:-13rem;bottom:-11rem;background:linear-gradient(20deg,var(--a),var(--c))}
+.bg i:nth-child(3){width:13rem;height:13rem;left:46%;bottom:9%;background:linear-gradient(160deg,var(--c),var(--b))}
+.top .wrap,.hero>div,.facts,section>.wrap,footer.wrap{background:var(--pane);border:1px solid var(--edge);
+ -webkit-backdrop-filter:blur(22px) saturate(1.5);backdrop-filter:blur(22px) saturate(1.5);box-shadow:inset 0 1px 0 var(--shine),0 18px 40px -18px var(--shade)}
+.top{background:none;border:0;top:.75rem;padding-inline:.75rem}
+.top .wrap{border-radius:99px;min-height:3.5rem;padding-inline:1.5rem 1rem;max-width:70.5rem}
+.hero{padding:3rem .75rem 1.5rem;gap:0}
+.hero>div{padding:clamp(1.5rem,5vw,3.75rem);border-radius:28px}
+.facts{border-radius:20px;margin:-1.25rem 1rem 0;padding:1.4rem 1.5rem;position:relative}
+.btn{border-radius:99px}.btn:not(.main):hover{background:var(--soft)}
+section{border:0;padding:.75rem}
+section>.wrap{border-radius:28px;padding:clamp(1.5rem,4vw,3rem);max-width:70.5rem}
+.contact{background:none}
+.feat{background:var(--tile);border:1px solid var(--line);border-radius:18px;padding:1.1rem;margin:0;align-content:start}
+.feat.plain{padding:1.5rem}
+.gal{display:grid;gap:1.1rem}.feat img{border-radius:10px;border:0}
+.more{margin-top:2.5rem}
+footer.wrap{width:fit-content;border-radius:99px;padding:.6rem 1.25rem;margin-block:1rem 2rem;color:var(--text)}
+@media(max-width:47.99rem){.hero>div{padding-bottom:3rem}.bg i:nth-child(1){width:26rem;height:26rem}.bg i:nth-child(2){width:22rem;height:22rem}}
+@media(min-width:56rem){
+ .hero{grid-template-columns:1fr;padding-top:4rem;max-width:72rem}
+ .facts{grid-template-columns:repeat(3,auto);justify-self:end;margin:-2.25rem 3rem 0 0;gap:2.75rem;padding:1.5rem 2rem}
+ section>.wrap{grid-template-columns:1fr;gap:1.75rem}
+ .gal{grid-template-columns:1fr 1fr}
+ .gal .feat:not(.plain){grid-template-columns:1fr}
+ .gal .feat:first-child{grid-column:1/-1;grid-template-columns:1.3fr 1fr}
 }
+@media(prefers-reduced-transparency:reduce){:root[data-theme]{--pane:var(--bg)}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){:root[data-theme]{--pane:var(--bg)}}
 
-.info{padding:clamp(1.25rem,3vw,2rem)}
-.class{font:400 1.05rem/1.3 var(--pixel);color:var(--gold)}
-h1{font-size:clamp(2.6rem,7vw,4.6rem);line-height:.95;margin-top:.4rem;font-weight:700}
-.attrs{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.25rem 1.5rem;margin-top:1.5rem;padding:0}
-.attrs div{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:2px dashed color-mix(in srgb,var(--line) 70%,transparent)}
-.attrs dt{color:var(--muted);font-size:.95rem;display:flex;align-items:center;gap:.6rem}
-.ic{width:1.15rem;height:1.15rem;flex:none;fill:var(--gold);shape-rendering:crispEdges}
-.attrs dd{margin:0;font-weight:600;text-align:right}
-.dialog{margin-top:1.75rem;padding:1.1rem 1.25rem;background:var(--panel-2);box-shadow:0 0 0 3px var(--line);font:400 1.15rem/1.5 var(--pixel);min-height:7.5rem}
-.typing #say{visibility:hidden}
-.dialog .who{display:block;color:var(--gold);font-size:.95rem}
-.caret{display:inline-block;width:.6em;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
-
-/* ---------- sections ---------- */
-section{padding-block:4rem;scroll-margin-top:3.5rem}
-html{scrollbar-color:var(--gold) var(--panel);scrollbar-width:auto}
-::-webkit-scrollbar{width:14px;height:10px}
-::-webkit-scrollbar-track{background:var(--panel);box-shadow:inset 3px 0 0 var(--line)}
-::-webkit-scrollbar-thumb{background:var(--gold);border:3px solid var(--panel);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
-.menu a[aria-current="true"]{color:var(--gold)}
-.menu a[aria-current="true"]::before{content:"▸ "}
-/* scroll progress as an XP bar under the header */
-.top::after{content:"";position:absolute;left:0;right:0;bottom:calc(var(--px) * -1);height:var(--px);transform-origin:left;transform:scaleX(0);background:var(--xp)}
-@supports (animation-timeline:scroll()){@media (prefers-reduced-motion:no-preference){
-  .top::after{animation:xpfill linear both;animation-timeline:scroll(root)}
-  @keyframes xpfill{to{transform:scaleX(1)}}
-}}
-.title{display:flex;align-items:center;gap:1rem;margin-bottom:2rem}
-.title::after{content:"";flex:1;height:var(--px);background:repeating-linear-gradient(90deg,var(--line) 0 12px,transparent 12px 20px)}
-h2{font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1}
-h2 small{display:block;font:400 1rem/1.4 var(--body);color:var(--muted);margin-top:.5rem;letter-spacing:0}
-
-/* lore: one short lead + four scannable highlights */
-.lore{padding:clamp(1.25rem,3vw,2rem);display:grid;gap:1.75rem}
-@media (min-width:60rem){.lore{grid-template-columns:1fr 1.15fr;gap:2.5rem;align-items:center}}
-.lead{font-size:clamp(1.15rem,2vw,1.3rem);line-height:1.6;max-width:40ch}
-.perks{list-style:none;padding:0;display:grid;gap:.75rem}
-@media (min-width:36rem){.perks{grid-template-columns:1fr 1fr}}
-.perks li{display:grid;grid-template-columns:2.5rem 1fr;gap:.8rem;align-items:start;padding:.85rem;background:var(--panel-2);box-shadow:inset 0 0 0 2px var(--line)}
-.perks .ic{width:2.5rem;height:2.5rem;padding:.55rem;background:var(--bg);box-shadow:inset 0 0 0 2px var(--line)}
-.perks b{display:block;font:600 1.05rem/1.2 var(--pixel)}
-.perks div > span{display:block;margin-top:.25rem;font-size:.92rem;line-height:1.45;color:var(--muted)}
-
-/* quest log: list of quests + the selected one in detail */
-.log{display:grid;gap:1.5rem;align-items:start}
-@media (min-width:60rem){.log{grid-template-columns:17rem 1fr}.log .quest{grid-column:2}.qlist{grid-row:1 / span 17}}
-.qlist{padding:.6rem;display:flex;gap:.4rem;overflow-x:auto;scrollbar-width:thin}
-@media (min-width:60rem){.qlist{flex-direction:column;position:sticky;top:5.5rem;max-height:calc(100vh - 7rem);overflow-y:auto}}
-.qlist button{all:unset;box-sizing:border-box;cursor:pointer;flex:0 0 auto;display:grid;gap:.2rem;padding:.75rem .9rem .75rem 1.6rem;position:relative;min-height:3.5rem}
-.qlist button b{font:600 1.15rem/1.1 var(--pixel)}
-.qlist button span{font-size:.8rem;color:var(--muted)}
-.qlist button::before{content:"▸";position:absolute;left:.55rem;top:.7rem;font:400 1.1rem/1 var(--pixel);color:var(--gold);opacity:0}
-.qlist button:hover{background:var(--panel-2)}
-.qlist button[aria-selected="true"]{background:var(--panel-2);box-shadow:inset 0 0 0 3px var(--gold)}
-.qlist button[aria-selected="true"]::before{opacity:1}
-.qlist button:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
-.quest{padding:1rem}
-.quest[hidden]{display:none}
-.tag{display:inline-block;margin:0 .6rem .7rem 0;padding:.3rem .6rem;font:600 .85rem/1 var(--pixel);background:var(--gold);color:var(--on-gold);box-shadow:0 3px 0 var(--drop)}
-.tag.side{background:var(--panel);color:var(--text);box-shadow:0 0 0 2px var(--line),0 3px 0 var(--drop)}
-.qbody{display:grid;gap:1.5rem;padding:.6rem .4rem .4rem}
-@media (min-width:48rem){.qbody{grid-template-columns:1.5fr 1fr;gap:2rem}}
-.qmeta{font:400 .9rem/1.2 var(--pixel);color:var(--muted)}
-.quest h3{font-size:clamp(1.8rem,3.6vw,2.5rem);line-height:1.05;margin-top:.3rem}
-.quest p{margin-top:.8rem}
-.quest h4{font:600 1.05rem/1.2 var(--pixel);color:var(--gold);margin-top:1.4rem}
-.did{list-style:none;padding:0;margin-top:.6rem;display:grid;gap:.45rem}
-.did li{position:relative;padding-left:1.4rem;color:var(--muted);font-size:.98rem}
-.did li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;background:var(--xp);box-shadow:2px 2px 0 var(--drop)}
-.side{display:flex;flex-direction:column;gap:.8rem;align-content:start}
-.loot{font:400 1rem/1.2 var(--pixel);color:var(--gold)}
-.items{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem}
-.items li{padding:.3rem .6rem;font:400 .9rem/1.2 var(--pixel);background:var(--panel-2);box-shadow:0 0 0 2px color-mix(in srgb,var(--c,var(--line)) 75%,transparent)}
-.qlinks{display:flex;flex-wrap:wrap;gap:.5rem;padding-top:.4rem}
-.qlinks .btn{min-height:2.75rem;font-size:.95rem;padding:0 1rem}
-.note{font-size:.85rem;color:var(--muted);margin:0}
-@media (prefers-reduced-motion:no-preference){.quest:not([hidden]){animation:open .25s steps(4)}@keyframes open{from{opacity:0;transform:translateY(8px)}}}
-
-/* inventory: item grid + item card */
-.inv{padding:clamp(1rem,3vw,1.5rem)}
-.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.25rem}
-.filters button{all:unset;cursor:pointer;box-sizing:border-box;min-height:2.75rem;padding:0 1rem;display:inline-flex;align-items:center;gap:.5rem;
-  font:600 .95rem/1 var(--pixel);background:var(--panel-2);box-shadow:inset 0 0 0 2px var(--line)}
-.filters button[data-filter]:not([data-filter="all"])::before{content:"";width:10px;height:10px;background:var(--c)}
-.filters button[aria-pressed="true"]{background:var(--gold);color:var(--on-gold);box-shadow:inset 0 0 0 2px var(--gold)}
-.filters button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.inv-body{display:grid;gap:1.25rem}
-@media (min-width:56rem){.inv-body{grid-template-columns:1fr 17rem;align-items:start}}
-.bag{list-style:none;padding:.6rem;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(5.6rem,1fr));gap:.5rem;
-  background:color-mix(in srgb,var(--bg) 60%,var(--panel));box-shadow:inset 0 0 0 3px var(--line)}
-.bag button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;aspect-ratio:1;display:grid;grid-template-rows:1fr auto;justify-items:center;align-items:center;
-  padding:.55rem .3rem .45rem;text-align:center;font:600 .82rem/1.1 var(--pixel);background:var(--panel-2);
-  box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 55%,transparent),inset 0 -5px 0 0 color-mix(in srgb,var(--c) 22%,transparent);
-  transition:transform .12s,opacity .2s}
-.bag button{overflow-wrap:anywhere;hyphens:auto}
-@media (max-width:55.99rem){
-  .bag{grid-template-columns:repeat(auto-fill,minmax(4.4rem,1fr));padding:.45rem;gap:.4rem}
-  .bag button{font-size:.72rem;padding:.4rem .2rem .35rem}
-  .bag button svg{width:1.45rem;height:1.45rem}
-  .card{order:-1;display:grid;grid-template-columns:auto 1fr;column-gap:1rem;align-items:center;padding:1rem}
-  .card-icon{grid-row:1 / 3}
-  .card h3{margin-top:0;font-size:1.35rem}
-  .card-label,.card-used{grid-column:1 / -1}
+.bg i:nth-child(1){background:linear-gradient(200deg,#7E9CC4,#34507A 70%)}
+.profiles{display:flex;gap:1.5rem;margin-top:1.5rem;font-weight:600}.profiles a{padding-block:.3rem}
+.hero h1{text-wrap:balance}
+.feat{display:flex;flex-direction:column;gap:.75rem}
+.feat .txt{flex:1;display:flex;flex-direction:column;align-items:flex-start}
+.feat .links{margin-top:auto;padding-top:1rem}
+.feat details{border-top:1px solid var(--line);padding-top:.6rem}
+.st{color:var(--muted);font-size:.95rem}
+.row .nm{flex:0 0 auto}.row .st{margin-left:auto}
+@media(max-width:55.99rem){
+ .st{display:none}.row .nm{flex:1}
+ #open{padding-inline:.5rem}
+ .top .wrap{position:relative}
+ .menu.open{display:grid;position:absolute;top:calc(100% + .5rem);left:0;right:0;padding:.75rem 1rem;background:var(--bg);border:1px solid var(--edge);border-radius:20px;box-shadow:0 18px 40px -12px var(--shade)}
+ .menu.open a{padding:.8rem .5rem;color:var(--text)}
 }
-.bag button svg{width:1.9rem;height:1.9rem;fill:var(--c);shape-rendering:crispEdges}
-.bag button:hover,.bag button:focus-visible{transform:translateY(-3px);box-shadow:inset 0 0 0 2px var(--c),inset 0 -5px 0 0 color-mix(in srgb,var(--c) 35%,transparent),0 0 16px -4px var(--c);outline:none}
-.bag button[aria-pressed="true"]{box-shadow:inset 0 0 0 3px var(--gold),0 0 0 2px var(--bg),0 0 18px -2px var(--gold)}
-.bag button.dim{opacity:.22}
-.card{padding:1.25rem;background:var(--panel-2);box-shadow:inset 0 0 0 3px var(--line);min-height:100%}
-@media (min-width:56rem){.card{position:sticky;top:5.5rem}}
-.card-icon svg{width:3rem;height:3rem;fill:var(--c);shape-rendering:crispEdges}
-.card h3{font-size:1.6rem;line-height:1.1;margin-top:.6rem}
-.card-cat{font:400 .95rem/1.2 var(--pixel);color:var(--c);margin-top:.3rem}
-.card-label{font:600 .95rem/1.2 var(--pixel);color:var(--gold);margin-top:1.1rem}
-.card-used{list-style:none;padding:0;margin-top:.5rem;display:grid;gap:.35rem}
-.card-used li{display:flex;gap:.6rem;align-items:center;font-size:.95rem}
-.card-used li::before{content:"";width:8px;height:8px;flex:none;background:var(--xp)}
-.passives{margin-top:1.25rem;padding-top:1rem;border-top:3px dashed color-mix(in srgb,var(--line) 70%,transparent)}
-.passives .card-label{margin-top:0}
-.passives ul{list-style:none;padding:0;margin-top:.6rem;display:flex;flex-wrap:wrap;gap:.5rem}
-.passives li{padding:.35rem .7rem;font:400 .9rem/1.2 var(--pixel);background:var(--panel-2);box-shadow:inset 0 0 0 2px var(--line)}
-
-/* journey */
-.journey{list-style:none;padding:0;position:relative;display:grid;gap:1.25rem}
-.journey::before{content:"";position:absolute;left:13px;top:.5rem;bottom:.5rem;width:var(--px);background:repeating-linear-gradient(var(--line) 0 10px,transparent 10px 18px)}
-.journey li{display:grid;grid-template-columns:30px 1fr;gap:1.1rem;align-items:start}
-.node{width:30px;height:30px;margin-top:1.2rem;background:var(--panel-2);box-shadow:0 0 0 4px var(--line);position:relative;z-index:1}
-.stop{padding:1rem 1.25rem;display:grid;gap:.2rem}
-@media (min-width:48rem){.stop{grid-template-columns:1fr auto;column-gap:2rem;align-items:baseline}}
-.stop h3{font-size:1.4rem;line-height:1.15}
-.stop .what{color:var(--muted)}
-.stop time{font:400 .95rem/1.2 var(--pixel);color:var(--muted)}
-@media (min-width:48rem){.stop time{grid-column:2;grid-row:1 / span 2;align-self:center}}
-
-/* training: degree, live GitHub panel, certifications with evidence */
-.train{display:grid;gap:1.5rem}
-@media (min-width:56rem){.train{grid-template-columns:1fr 1.6fr;align-items:start}}
-.train .panel,.trophies{padding:1.4rem}
-.train h3,.trophies h3{font-size:1.25rem;margin-bottom:1rem}
-.degree{font:600 1.3rem/1.25 var(--pixel)}
-.muted{color:var(--muted);margin:.4rem 0 1.2rem}
-.gh-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem 1rem;margin-bottom:1rem}
-.gh-head h3{margin:0}
-.gh-head .btn{min-height:2.75rem;font-size:.95rem;padding:0 1rem}
-.ghstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5rem,1fr));gap:.6rem;margin:0}
-.ghstats div{padding:.75rem .9rem;background:var(--panel-2);box-shadow:inset 0 0 0 2px var(--line)}
-.ghstats dt{font-size:.85rem;color:var(--muted)}
-.ghstats dd{margin:.2rem 0 0;font:600 1.35rem/1.15 var(--pixel);overflow-wrap:anywhere}
-.ghstats dd small{display:block;font:400 .85rem/1.3 var(--body);color:var(--muted)}
-.gh h4{font:600 1rem/1.2 var(--pixel);color:var(--gold);margin:1.3rem 0 .7rem}
-.langs{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
-.langs li{display:grid;grid-template-columns:6.5rem 1fr 1.6rem;gap:.75rem;align-items:center;font-size:.92rem}
-.langs .track{height:12px;background:var(--panel-2);box-shadow:inset 0 0 0 2px var(--line)}
-.langs .track i{display:block;height:100%;width:var(--v);background:var(--gold)}
-.langs li:hover .track i{background:color-mix(in srgb,var(--gold) 80%,#fff)}
-.langs .val{text-align:right;font:600 .95rem/1 var(--body);font-variant-numeric:tabular-nums}
-.gh-note{margin-top:1rem;font-size:.85rem;color:var(--muted)}
-.trophies{margin:1.5rem var(--px) 0}
-.badges{list-style:none;padding:0;display:grid;gap:.75rem}
-@media (min-width:40rem){.badges{grid-template-columns:1fr 1fr}}
-@media (min-width:64rem){.badges{grid-template-columns:repeat(3,1fr)}}
-.badges li{display:grid;grid-template-columns:2.5rem 1fr;gap:.8rem;align-items:center;padding:.7rem .8rem;background:var(--panel-2);box-shadow:0 0 0 2px var(--line)}
-.badges svg{width:2.5rem;height:2.5rem;shape-rendering:crispEdges}
-.badges b{display:block;font:600 .98rem/1.3 var(--body)}
-.badges .ev .n{display:inline;font:600 .9rem/1 var(--body);font-variant-numeric:tabular-nums}
-.badges small{color:var(--muted);font-size:.8rem}
-.badges .ev{display:inline-flex;align-items:center;gap:.5rem;min-height:2.25rem;margin-top:.55rem;padding:0 .7rem;
-  font:400 .85rem/1.2 var(--pixel);color:var(--text);text-decoration:none;background:var(--bg);box-shadow:inset 0 0 0 2px var(--line);transition:box-shadow .12s,color .12s}
-.badges .ev::before{content:"";width:12px;height:10px;flex:none;background:var(--xp);clip-path:polygon(0 0,42% 0,54% 22%,100% 22%,100% 100%,0 100%)}
-.badges .ev:hover{color:var(--gold);box-shadow:inset 0 0 0 2px var(--gold)}
-.badges .ev:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.badges .ev:empty{display:none}
-
-/* contact dialog */
-.talk{padding:clamp(1.25rem,4vw,2.25rem);display:grid;gap:1.5rem}
-@media (min-width:52rem){.talk{grid-template-columns:9rem 1fr;align-items:start}}
-.talk .sprite{max-width:9rem}
-.talk h2{font-size:clamp(1.7rem,4vw,2.4rem)}
-.talk p{margin-top:.6rem;color:var(--muted);max-width:36rem}
-.choices{list-style:none;padding:0;margin-top:1.25rem;display:grid;gap:.25rem}
-.choices a{display:flex;gap:.75rem;align-items:baseline;padding:.8rem .5rem;text-decoration:none;font:400 clamp(1.05rem,2.6vw,1.35rem)/1.2 var(--pixel);overflow-wrap:anywhere}
-.choices a::before{content:"▸";color:var(--gold);opacity:0;transition:opacity .1s}
-.choices a:hover,.choices a:focus-visible{color:var(--gold)}
-.choices a:hover::before,.choices a:focus-visible::before{opacity:1}
-.choices small{font:400 .85rem/1 var(--body);color:var(--muted);margin-left:auto;white-space:nowrap}
-footer{padding-block:2rem 3rem;text-align:center;font:400 .95rem/1.4 var(--pixel);color:var(--muted)}
-
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+@media(min-width:56rem){#open{display:none}
+ .jobs li{align-items:baseline}
+ .gal .feat:first-child{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;padding:2rem}
+ .gal .feat:first-child details{grid-column:auto;border:0;padding:0}
+}
+@media print{.bg,.top,.cta{display:none}.wrap,.hero>div,.facts{box-shadow:none!important;backdrop-filter:none!important}}
 </style>
 </head>
 <body>
-
-<header class="top">
-  <div class="wrap">
-    <a class="logo" href="#top"><svg viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path fill="var(--gold)" d="M3 0h2v1h1v2h2v2H6v2H5v1H3V7H2V5H0V3h2V1h1z"/><path fill="var(--bg)" d="M3 3h2v2H3z"/></svg>Guilherme Miserski</a>
-    <nav class="menu" aria-label="Seções" data-en-aria="Sections">
-      <a href="#missoes" data-en="Quests">Missões</a>
-      <a href="#inventario" data-en="Inventory">Inventário</a>
-      <a href="#jornada" data-en="Journey">Jornada</a>
-      <a href="#contato" data-en="Contact">Contato</a>
-    </nav>
-    <button type="button" id="lang">EN</button>
-    <button type="button" id="theme">
-      <svg class="i-moon" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 0h3v1H4v1H3v4h1v1h3v1H3V7H2V6H1V2h1V1h1z"/></svg>
-      <svg class="i-sun" viewBox="0 0 8 8" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 0h2v1H3zM3 7h2v1H3zM0 3h1v2H0zM7 3h1v2H7zM3 2h2v1h1v2H5v1H3V5H2V3h1z"/></svg>
-    </button>
-  </div>
-</header>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<a class="skip" href="#top" data-en="Skip to content">Ir para o conteúdo</a>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">Guilherme Miserski</a>
+  <nav class="menu" id="menu" aria-label="Seções" data-en-aria="Sections">
+    <a href="#experiencia" data-en="Experience">Experiência</a>
+    <a href="#projetos" data-en="Projects">Projetos</a>
+    <a href="#tecnologias" data-en="Technologies">Tecnologias</a>
+    <a href="#formacao" data-en="Education">Formação</a>
+    <a href="#contato" data-en="Contact">Contato</a>
+  </nav>
+  <button type="button" id="open" aria-expanded="false" aria-controls="menu" >Menu</button>
+  <button type="button" id="lang">EN</button>
+  <button type="button" id="theme"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg></button>
+</div></header>
 
 <main id="top">
-  <div class="wrap sheet">
-    <div class="panel portrait">
-      <svg class="sprite" data-sprite viewBox="0 0 16 16" shape-rendering="crispEdges" role="img" aria-label="Retrato em pixel art de um desenvolvedor com notebook" data-en-aria="Pixel art portrait of a developer with a laptop"></svg>
-      <div class="level"><b><span data-en="Lv.">Nv.</span> <span id="lvl">4</span></b><span data-en="years as a dev">anos como dev</span></div>
-      <div class="bar" style="--c:var(--xp)"><i id="xp"></i></div>
-      <div class="bar-label"><span data-en="XP to next level">XP para o próximo nível</span><span id="xp-txt"></span></div>
-    </div>
-
-    <div class="panel info">
-      <p class="class" data-en="Class: full stack developer">Classe: desenvolvedor full stack</p>
-      <h1>Guilherme Miserski</h1>
-      <dl class="attrs">
-        <div><dt><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M1 0h6v1H6v2H5v2h1v2h1v1H1V7h1V5h1V3H2V1H1z"/></svg><span data-en="Experience">Experiência</span></dt><dd><span id="yrs">4</span> <span data-en="years">anos</span></dd></div>
-        <div><dt><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M2 0h4v1h1v3H6v1H5v2H3V5H2V4H1V1h1zM3 2v1h2V2z"/></svg><span data-en="Origin">Origem</span></dt><dd>São João, PR</dd></div>
-        <div><dt><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M6 0h2v2H7v1H6v1H5v1H4v1h1v1H4v1H3V7H2v1H1V7H0V6h1V5h1V4h1V3h1V2h1V1h1z"/></svg><span data-en="Main weapon">Arma principal</span></dt><dd>C# / .NET</dd></div>
-        <div><dt><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M1 0h6v4H6v2H5v1H3V6H2V4H1zM3 2v2h2V2z"/></svg><span data-en="Secondary">Secundária</span></dt><dd>React / Angular</dd></div>
-        <div><dt><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M0 1h3v1h2V1h3v6H5v1H3V7H0zM1 2v4h2V3H2V2zM6 2v1H5v3h2V2z"/></svg><span data-en="Training">Treinamento</span></dt><dd>ADS, UNIDEP</dd></div>
-      </dl>
-      <p class="dialog"><span class="who">Guilherme</span><span id="say" data-en="I build web systems end to end: React and Angular up front, C# and .NET APIs behind, and databases that hold up as things grow.">Construo sistemas web de ponta a ponta: React e Angular na frente, APIs em C# e .NET por trás, e bancos de dados que aguentam o crescimento.</span><span class="caret" aria-hidden="true">▮</span></p>
-      <div class="cta">
-        <a class="btn gold" href="#missoes" data-en="See quests">Ver missões</a>
-        <a class="btn" href="mailto:guilhermemiserski@hotmail.com" data-en="Recruit me">Recrutar para a party</a>
-      </div>
-    </div>
+<div class="wrap hero">
+  <div>
+    <h1>Guilherme Miserski</h1>
+    <p class="role" data-en="Full stack developer, .NET and React">Desenvolvedor full stack .NET e React</p>
+    <p class="say" data-en="I build web systems end to end: React and Angular up front, C# and .NET APIs behind, and databases that hold up as things grow.">Construo sistemas web de ponta a ponta: React e Angular na frente, APIs em C# e .NET por trás, e bancos de dados que aguentam o crescimento.</p>
+    <div class="cta"><a class="btn main" href="#projetos" data-en="See projects">Ver projetos</a><a class="btn" href="#contato" data-en="Get in touch">Entrar em contato</a></div>
+    <p class="profiles"><a href="https://github.com/guilhermemiserski">GitHub</a> <a href="https://www.linkedin.com/in/guilhermemiserski/">LinkedIn</a></p>
   </div>
+  <dl class="facts">
+    <div><dt data-en="Current role">Cargo atual</dt><dd>Fullstack Developer, Tech6 Group</dd></div>
+    <div><dt data-en="Experience">Experiência</dt><dd><span id="yrs">4</span> <span data-en="years in development">anos em desenvolvimento</span></dd></div>
+    <div><dt data-en="Based in">Localização</dt><dd>São João, PR</dd></div>
+  </dl>
+</div>
 
-  <section class="wrap" id="historia">
-    <div class="title"><h2 data-en="Backstory">História</h2></div>
-    <div class="panel lore">
-      <p class="lead" data-en="I'm a full stack developer who builds web systems end to end. I started out in administration, moved into software in 2021, and today I deliver everything from the API to the interface, with an eye on performance and maintainability.">Sou desenvolvedor full stack e construo sistemas web de ponta a ponta. Comecei na área administrativa, migrei para software em 2021 e hoje entrego da API à interface, com atenção a desempenho e manutenção.</p>
-      <ul class="perks">
-        <li><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M1 0h6v1H6v2H5v2h1v2h1v1H1V7h1V5h1V3H2V1H1z"/></svg><div><b><span id="yrs2">4</span> <span data-en="years as a dev">anos como dev</span></b><span data-en="Building web systems since 2022.">Desenvolvendo sistemas web desde 2022.</span></div></li>
-        <li><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M6 0h2v2H7v1H6v1H5v1H4v1h1v1H4v1H3V7H2v1H1V7H0V6h1V5h1V4h1V3h1V2h1V1h1z"/></svg><div><b data-en="End to end">Ponta a ponta</b><span data-en="Architecture, back end, front end and deploy.">Arquitetura, back-end, front-end e deploy.</span></div></li>
-        <li><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M1 0h6v4H6v2H5v1H3V6H2V4H1zM3 2v2h2V2z"/></svg><div><b data-en="Team player">Trabalho em equipe</b><span data-en="Remote, cross-functional teams with Scrum and Kanban.">Times remotos e multidisciplinares, com Scrum e Kanban.</span></div></li>
-        <li><svg class="ic" viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="M0 1h3v1h2V1h3v6H5v1H3V7H0zM1 2v4h2V3H2V2zM6 2v1H5v3h2V2z"/></svg><div><b data-en="Code that lasts">Código que dura</b><span data-en="Clean Code and SOLID, built to be maintained.">Clean Code e SOLID, pensado para ser mantido.</span></div></li>
-      </ul>
-    </div>
-  </section>
+<section id="experiencia"><div class="wrap">
+  <h2 data-en="Experience">Experiência</h2>
+  <div>
+    <ol class="jobs">
+      <li><h3>Tech6 Group</h3><p>Fullstack Developer</p><time data-en="Mar 2025 to present">mar 2025 até hoje</time></li>
+      <li><h3>Softfocus</h3><time data-en="Aug 2022 to Mar 2025">ago 2022 a mar 2025</time>
+        <p>Fullstack Developer <span class="muted" data-en="from Mar 2024">desde mar 2024</span></p>
+        <p>Fullstack Developer Jr. <span class="muted" data-en="until Mar 2024">até mar 2024</span></p></li>
+      <li><h3>Coasul Cooperativa Agroindustrial</h3><p data-en="Administrative assistant">Assistente administrativo</p><time data-en="Apr 2016 to Mar 2018">abr 2016 a mar 2018</time></li>
+    </ol>
+    <p class="worked" data-en="I started out in administration and moved into software in 2021. I work with remote, cross-functional teams using Scrum and Kanban, and deliver everything from the API to the interface, with an eye on performance and maintainability.">Comecei na área administrativa e migrei para software em 2021. Trabalho com times remotos e multidisciplinares, em Scrum e Kanban, e entrego da API à interface, com atenção a desempenho e manutenção.</p>
+  </div>
+</div></section>
 
-  <section class="wrap" id="missoes">
-    <div class="title"><h2 data-en="Quest log">Diário de missões<small data-en="Personal projects, newest first. Pick one to see the details.">Projetos pessoais, do mais recente. Escolha um para ver os detalhes.</small></h2></div>
-    <div class="log">
-      <div class="panel qlist" role="tablist" aria-label="Missões" data-en-aria="Quests">
-        <button role="tab" id="t-pai" aria-controls="q-pai"><b>Personal AI</b><span><span data-en="Main quest">Missão principal</span>, 2026</span></button>
-        <button role="tab" id="t-gol" aria-controls="q-gol"><b data-en="Is it a scam?">É golpe?</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-dsc" aria-controls="q-dsc"><b>Descomplica</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-rx" aria-controls="q-rx"><b data-en="Statement X-Ray">Raio-X do Extrato</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-lab" aria-controls="q-lab"><b data-en="AI Lab">Laboratório de IA</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-eld" aria-controls="q-eld"><b>Eldervale Online</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-frs" aria-controls="q-frs"><b>AI Freestyle</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-ilha" aria-controls="q-ilha"><b>Ilha Náufraga</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-cv" aria-controls="q-cv"><b>Curriculum Generator</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-ar" aria-controls="q-ar"><b>Ar</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-zt" aria-controls="q-zt"><b>Zoom Caption Translator</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-vh" aria-controls="q-vh"><b>Monitor de vagas</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-ec" aria-controls="q-ec"><b>English Coach</b><span><span data-en="Side quest">Missão secundária</span>, 2026</span></button>
-        <button role="tab" id="t-map" aria-controls="q-map"><b>Map Tracker</b><span><span data-en="Side quest">Missão secundária</span>, 2025</span></button>
-        <button role="tab" id="t-ig" aria-controls="q-ig"><b>Instagram Follower Checker</b><span><span data-en="Side quest">Missão secundária</span>, 2025</span></button>
-        <button role="tab" id="t-gdm" aria-controls="q-gdm"><b>GDM ERP</b><span><span data-en="Side quest">Missão secundária</span>, 2023</span></button>
-        <button role="tab" id="t-pl" aria-controls="q-pl"><b>Playlistfy</b><span><span data-en="Side quest">Missão secundária</span>, 2023</span></button>
-      </div>
-
-      <div class="panel quest" id="q-pai" role="tabpanel" aria-labelledby="t-pai">
-        <div class="qbody">
-          <div>
-            <span class="tag" data-en="Main quest">Missão principal</span>
-            <span class="qmeta" data-en="2026, personal project, live">2026, projeto pessoal, no ar</span>
-            <h3>Personal AI</h3>
-            <p data-en="An AI gym coach. The person answers a short onboarding and gets a weekly training plan built for their goal, level and available days, with each exercise shown with images and videos.">Um treinador de academia com IA. A pessoa responde um onboarding curto e recebe um plano de treino semanal montado para o seu objetivo, nível e dias disponíveis, com cada exercício mostrado com imagens e vídeos.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+<section id="projetos"><div class="wrap">
+  <h2 data-en="Personal projects">Projetos pessoais</h2>
+  <div>
+<div class="gal"><article class="feat plain">
+<div class="txt"><h3>English Coach</h3><p data-en="An AI English conversation tutor: you speak into the microphone and get grammar corrections, pronunciation scores and vocabulary tips across ten everyday scenarios.">Tutor de conversação em inglês com IA: a pessoa fala pelo microfone e recebe correção de gramática, nota de pronúncia e sugestões de vocabulário, em dez cenários do dia a dia.</p><ul class="stack"><li>C#</li><li>.NET</li><li>React</li><li>TypeScript</li><li>Tailwind</li><li>PostgreSQL</li><li>OpenAI</li><li>Docker</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/english-coach-ai" data-en="Source code">Código</a></div></div>
+<details open><summary data-en="What I built">O que eu fiz</summary><ul class="did">
+              <li data-en=".NET 9 API with EF Core and PostgreSQL">API em .NET 9 com EF Core e PostgreSQL</li>
+              <li data-en="Voice conversation with OpenAI transcription, GPT and TTS">Conversa por voz com transcrição, GPT e TTS da OpenAI</li>
+              <li data-en="Session summary with a CEFR level estimate">Resumo da sessão com estimativa de nível CEFR</li>
+              <li data-en="Progress dashboard with Recharts, XP, streaks and achievements">Painel de progresso com Recharts, XP, sequências e conquistas</li>
+            </ul></details></article>
+<article class="feat plain">
+<div class="txt"><h3>Personal AI</h3><p data-en="An AI gym coach. The person answers a short onboarding and gets a weekly training plan built for their goal, level and available days, with each exercise shown with images and videos.">Um treinador de academia com IA. A pessoa responde um onboarding curto e recebe um plano de treino semanal montado para o seu objetivo, nível e dias disponíveis, com cada exercício mostrado com imagens e vídeos.</p><ul class="stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind</li><li>FastAPI</li><li>Python</li><li>PostgreSQL</li><li>Docker</li><li>Playwright</li></ul><div class="links"><a href="https://personal-ai-web.onrender.com" data-en="See it live">Ver online</a>
+              <a href="https://github.com/guilhermemiserski/personal-ai" data-en="Source code">Código</a></div><p class="note" data-en="Hosted on a free plan: the first visit can take up to a minute to wake up.">Hospedado em plano gratuito: o primeiro acesso pode levar até um minuto para acordar.</p></div>
+<details><summary data-en="What I built">O que eu fiz</summary><ul class="did">
               <li data-en="8-step onboarding in Next.js 15 and React 19">Onboarding em 8 etapas em Next.js 15 e React 19</li>
               <li data-en="Plan generated by Llama 3.3 (via Groq) and checked by my own validation rules">Plano gerado pelo Llama 3.3 (via Groq) e conferido por regras próprias de validação</li>
               <li data-en="Async FastAPI back end with SQLAlchemy and PostgreSQL">Back-end assíncrono em FastAPI com SQLAlchemy e PostgreSQL</li>
               <li data-en="Exercise library with images and videos from the public wger API">Biblioteca de exercícios com imagens e vídeos da API pública wger</li>
               <li data-en="Dashboard, progress, notifications and PDF export of the plan">Painel, progresso, notificações e exportação do plano em PDF</li>
               <li data-en="End-to-end tests with Playwright, deployed with Docker on Render">Testes end-to-end com Playwright e deploy com Docker no Render</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">Next.js</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Tailwind</li><li style="--c:var(--r-legend)">FastAPI</li><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-epic)">PostgreSQL</li><li style="--c:var(--r-unc)">Docker</li><li style="--c:var(--r-unc)">Playwright</li></ul>
-            <div class="qlinks">
-              <a class="btn gold" href="https://personal-ai-web.onrender.com" data-en="See it live">Ver online</a>
-              <a class="btn" href="https://github.com/guilhermemiserski/personal-ai" data-en="Source code">Código</a>
-            </div>
-            <p class="note" data-en="Hosted on a free plan: the first visit can take up to a minute to wake up.">Hospedado em plano gratuito: o primeiro acesso pode levar até um minuto para acordar.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-gol" role="tabpanel" aria-labelledby="t-gol">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3 data-en="Is it a scam?">É golpe?</h3>
-            <p data-en="Paste a suspicious message or send a WhatsApp screenshot and find out, in plain language, how risky it is, the red flags and what to do next. Built for people who have no one to ask in the moment, like older relatives.">Cole uma mensagem suspeita ou mande o print do WhatsApp e descubra, em linguagem simples, o risco, os sinais de alerta e o que fazer. Feito para quem não tem a quem perguntar na hora, como pais e avós.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
-              <li data-en="Two layers: deterministic link checks (fake bank domains, URL shorteners) plus Claude reading text and images">Duas camadas: checagem determinística de links (domínio falso de banco, encurtadores) e o Claude lendo texto e imagem</li>
-              <li data-en="Prompt-injection defence: the analysed message is treated as data, and an attempt to command the AI becomes a red flag">Defesa contra prompt injection: a mensagem analisada é tratada como dado, e tentar dar ordens à IA vira sinal de golpe</li>
-              <li data-en="Structured outputs so the interface always gets a valid risk level">Structured outputs para a interface sempre receber um nível de risco válido</li>
-              <li data-en="Accessible Streamlit interface: large text, traffic-light colours, numbered steps">Interface em Streamlit acessível: letra grande, cores de semáforo e passos numerados</li>
-              <li data-en="Rule tests, plus end-to-end UI tests that caught a lost-first-click bug">Testes das regras e testes de ponta a ponta da interface, que acharam um bug de clique perdido</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">Claude API</li><li style="--c:var(--r-legend)" data-en="Vision">Visão</li><li style="--c:var(--r-rare)">Streamlit</li><li style="--c:var(--r-epic)">Pydantic</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/detector-de-golpes" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-dsc" role="tabpanel" aria-labelledby="t-dsc">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>Descomplica</h3>
-            <p data-en="Upload a contract or a letter from the bank or social security and understand it in plain Portuguese: what it says, what you need to do and by when, fees and fines, and clauses that may be abusive under consumer law. Then chat with the document.">Envie um contrato ou uma carta do banco ou do INSS e entenda em português simples: o que diz, o que você precisa fazer e até quando, multas e taxas, e cláusulas que podem ser abusivas pelo Código de Defesa do Consumidor. Depois, converse com o documento.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
-              <li data-en="PDFs read natively by the model, with no extraction library">PDF lido direto pelo modelo, sem biblioteca de extração</li>
-              <li data-en="Chat answers cite the exact passage and page, so they can be checked">Respostas do chat citam o trecho e a página exatos, para poderem ser conferidas</li>
-              <li data-en="Prompt caching: follow-up questions reread the PDF at about 10% of the cost">Prompt caching: as perguntas seguintes releem o PDF por cerca de 10% do custo</li>
-              <li data-en="Nested structured outputs for deadlines, fees and warnings">Structured outputs aninhados para prazos, multas e alertas</li>
-              <li data-en="Responsible wording: “may be abusive”, pointing to consumer-protection services, never legal advice">Linguagem responsável: "pode ser abusiva", indicação de Procon e Defensoria, nunca aconselhamento jurídico</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">Claude API</li><li style="--c:var(--r-legend)" data-en="Citations">Citações</li><li style="--c:var(--r-legend)">Prompt caching</li><li style="--c:var(--r-rare)">Streamlit</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/descomplica-documentos" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-rx" role="tabpanel" aria-labelledby="t-rx">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3 data-en="Statement X-Ray">Raio-X do Extrato</h3>
-            <p data-en="Upload your bank's CSV and find the subscriptions you forgot you pay for, with what each one costs per year, spending by category and personalised tips.">Envie o CSV do banco e descubra as assinaturas que você esqueceu que paga, quanto cada uma custa por ano, os gastos por categoria e dicas personalizadas.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
-              <li data-en="Recurring-charge detection as a tested algorithm, no AI: same merchant, stable amount, once a month">Detecção de cobranças recorrentes por algoritmo testado, sem IA: mesmo lugar, valor estável, uma vez por mês</li>
-              <li data-en="Parser for messy real bank exports: account or card, comma or semicolon, Brazilian number format, latin-1">Leitor de exportações reais e bagunçadas: conta ou cartão, vírgula ou ponto e vírgula, número no formato brasileiro, latin-1</li>
-              <li data-en="Privacy by design: the AI only sees merchant names, then aggregated totals">Privacidade por design: a IA só vê nomes de estabelecimentos e, depois, totais agregados</li>
-              <li data-en="Token savings: 232 transactions become 16 unique names in one call">Economia de tokens: 232 transações viram 16 nomes únicos em uma chamada</li>
-              <li data-en="Graceful degradation: subscriptions still show if the API is down">Degradação graciosa: as assinaturas continuam aparecendo se a API cair</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">Claude API</li><li style="--c:var(--r-rare)">Streamlit</li><li style="--c:var(--r-epic)">CSV</li><li style="--c:var(--r-epic)">Pydantic</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/raio-x-financeiro" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-lab" role="tabpanel" aria-labelledby="t-lab">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, 4 study repositories">2026, 4 repositórios de estudo</span>
-            <h3 data-en="AI Lab">Laboratório de IA</h3>
-            <p data-en="Four small repositories, each covering one core piece of AI engineering without hiding it behind a framework. Every README ends with what you can learn from reading the code.">Quatro repositórios pequenos, cada um sobre uma peça central da engenharia de IA, sem esconder nada atrás de framework. Todo README termina com o que dá para aprender lendo o código.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
-              <li data-en="Fine-tuning: Claude generates balanced synthetic data and a Qwen 0.5B model is trained with QLoRA (TRL and PEFT)">Fine-tuning: o Claude gera dados sintéticos balanceados e um Qwen 0.5B é treinado com QLoRA (TRL e PEFT)</li>
-              <li data-en="RAG from scratch: chunking, multilingual embeddings, NumPy vector search and Hit@k/MRR metrics (Hit@4 = 1.00)">RAG do zero: chunking, embeddings multilíngues, busca vetorial em NumPy e métricas Hit@k/MRR (Hit@4 = 1,00)</li>
-              <li data-en="Text-to-SQL agent with a hand-written tool-use loop, a read-only database and the same tools served over MCP">Agente text-to-SQL com loop de tool use escrito à mão, banco somente leitura e as mesmas ferramentas servidas via MCP</li>
-              <li data-en="Evals: compares prompts and models with a dataset, an LLM judge with structured outputs and a report">Evals: compara prompts e modelos com dataset, juiz LLM com structured outputs e relatório</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">QLoRA</li><li style="--c:var(--r-legend)">RAG</li><li style="--c:var(--r-legend)">MCP</li><li style="--c:var(--r-legend)">Hugging Face</li><li style="--c:var(--r-epic)">NumPy</li><li style="--c:var(--r-epic)">SQLite</li></ul>
-            <div class="qlinks">
-              <a class="btn" href="https://github.com/guilhermemiserski/llm-distill-finetune">Fine-tuning</a>
-              <a class="btn" href="https://github.com/guilhermemiserski/rag-do-zero">RAG</a>
-              <a class="btn" href="https://github.com/guilhermemiserski/agente-sql-mcp" data-en="Agent + MCP">Agente + MCP</a>
-              <a class="btn" href="https://github.com/guilhermemiserski/llm-evals-judge">Evals</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-eld" role="tabpanel" aria-labelledby="t-eld">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>Eldervale Online</h3>
-            <p data-en="A multiplayer isometric fantasy RPG for up to 10 friends in the browser: gear-defined builds, real-time combat with telegraphed boss mechanics, instanced dungeons, personal loot and 1–99 skills.">RPG de fantasia isométrico e multiplayer para jogar com até 10 amigos no navegador: builds definidas pelo equipamento, combate em tempo real com chefes de mecânicas telegrafadas, masmorras instanciadas, loot pessoal e habilidades de 1 a 99.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul></details></article>
+<article class="feat plain">
+<div class="txt"><h3>Eldervale Online</h3><p data-en="A multiplayer isometric fantasy RPG for up to 10 friends in the browser: gear-defined builds, real-time combat with telegraphed boss mechanics, instanced dungeons, personal loot and 1–99 skills.">RPG de fantasia isométrico e multiplayer para jogar com até 10 amigos no navegador: builds definidas pelo equipamento, combate em tempo real com chefes de mecânicas telegrafadas, masmorras instanciadas, loot pessoal e habilidades de 1 a 99.</p><ul class="stack"><li>Three.js</li><li>React</li><li>TypeScript</li><li>Node.js</li><li>Colyseus</li><li>SQLite</li><li>Docker</li><li>Playwright</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/eldervale-online" data-en="Source code">Código</a></div></div>
+<details><summary data-en="What I built">O que eu fiz</summary><ul class="did">
               <li data-en="Three.js and React client with Vite, TypeScript monorepo">Cliente em Three.js e React com Vite, monorepo em TypeScript</li>
               <li data-en="Authoritative Colyseus/WebSocket server: party, chat and gear inspection">Servidor autoritativo com Colyseus e WebSocket: grupo, chat e inspeção de equipamento</li>
               <li data-en="Persistence with built-in node:sqlite and automatic daily backups">Persistência com o node:sqlite nativo e backup diário automático</li>
               <li data-en="Monte-Carlo simulation to balance loot and XP">Simulação Monte Carlo para balancear loot e XP</li>
               <li data-en="Network bots that clear the dungeon together and Playwright tests with two browsers">Bots de rede que limpam a masmorra juntos e testes com Playwright em dois navegadores</li>
               <li data-en="Single-port private server with invite code and Docker">Servidor privado em uma porta, com código de convite e Docker</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">Three.js</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-legend)">Node.js</li><li style="--c:var(--r-legend)">Colyseus</li><li style="--c:var(--r-epic)">SQLite</li><li style="--c:var(--r-unc)">Docker</li><li style="--c:var(--r-unc)">Playwright</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/eldervale-online" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-frs" role="tabpanel" aria-labelledby="t-frs">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>AI Freestyle</h3>
-            <p data-en="A Brazilian freestyle rap battle against an AI: low-poly 3D arena, 90 BPM boom-bap beat, an opponent MC that rhymes in Portuguese and a judge that scores by category.">Batalha de freestyle brasileira contra uma IA: arena 3D low-poly, beat boom-bap a 90 BPM, um MC adversário que rima em português e um juiz que dá nota por categoria.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul></details></article>
+<article class="feat plain">
+<div class="txt"><h3 data-en="Is it a scam?">É golpe?</h3><p data-en="Paste a suspicious message or send a WhatsApp screenshot and find out, in plain language, how risky it is, the red flags and what to do next. Built for people who have no one to ask in the moment, like older relatives.">Cole uma mensagem suspeita ou mande o print do WhatsApp e descubra, em linguagem simples, o risco, os sinais de alerta e o que fazer. Feito para quem não tem a quem perguntar na hora, como pais e avós.</p><ul class="stack"><li>Python</li><li>Claude API</li><li data-en="Vision">Visão</li><li>Streamlit</li><li>Pydantic</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/detector-de-golpes" data-en="Source code">Código</a></div></div>
+<details><summary data-en="What I built">O que eu fiz</summary><ul class="did">
+              <li data-en="Two layers: deterministic link checks (fake bank domains, URL shorteners) plus Claude reading text and images">Duas camadas: checagem determinística de links (domínio falso de banco, encurtadores) e o Claude lendo texto e imagem</li>
+              <li data-en="Prompt-injection defence: the analysed message is treated as data, and an attempt to command the AI becomes a red flag">Defesa contra prompt injection: a mensagem analisada é tratada como dado, e tentar dar ordens à IA vira sinal de golpe</li>
+              <li data-en="Structured outputs so the interface always gets a valid risk level">Structured outputs para a interface sempre receber um nível de risco válido</li>
+              <li data-en="Accessible Streamlit interface: large text, traffic-light colours, numbered steps">Interface em Streamlit acessível: letra grande, cores de semáforo e passos numerados</li>
+              <li data-en="Rule tests, plus end-to-end UI tests that caught a lost-first-click bug">Testes das regras e testes de ponta a ponta da interface, que acharam um bug de clique perdido</li>
+            </ul></details></article>
+<article class="feat plain">
+<div class="txt"><h3 data-en="AI Lab">Laboratório de IA</h3><p data-en="Four small repositories, each covering one core piece of AI engineering without hiding it behind a framework. Every README ends with what you can learn from reading the code.">Quatro repositórios pequenos, cada um sobre uma peça central da engenharia de IA, sem esconder nada atrás de framework. Todo README termina com o que dá para aprender lendo o código.</p><ul class="stack"><li>Python</li><li>QLoRA</li><li>RAG</li><li>MCP</li><li>Hugging Face</li><li>NumPy</li><li>SQLite</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/llm-distill-finetune">Fine-tuning</a>
+              <a href="https://github.com/guilhermemiserski/rag-do-zero">RAG</a>
+              <a href="https://github.com/guilhermemiserski/agente-sql-mcp" data-en="Agent + MCP">Agente + MCP</a>
+              <a href="https://github.com/guilhermemiserski/llm-evals-judge">Evals</a></div></div>
+<details><summary data-en="What I built">O que eu fiz</summary><ul class="did">
+              <li data-en="Fine-tuning: Claude generates balanced synthetic data and a Qwen 0.5B model is trained with QLoRA (TRL and PEFT)">Fine-tuning: o Claude gera dados sintéticos balanceados e um Qwen 0.5B é treinado com QLoRA (TRL e PEFT)</li>
+              <li data-en="RAG from scratch: chunking, multilingual embeddings, NumPy vector search and Hit@k/MRR metrics (Hit@4 = 1.00)">RAG do zero: chunking, embeddings multilíngues, busca vetorial em NumPy e métricas Hit@k/MRR (Hit@4 = 1,00)</li>
+              <li data-en="Text-to-SQL agent with a hand-written tool-use loop, a read-only database and the same tools served over MCP">Agente text-to-SQL com loop de tool use escrito à mão, banco somente leitura e as mesmas ferramentas servidas via MCP</li>
+              <li data-en="Evals: compares prompts and models with a dataset, an LLM judge with structured outputs and a report">Evals: compara prompts e modelos com dataset, juiz LLM com structured outputs e relatório</li>
+            </ul></details></article>
+</div><h3 class="more" data-en="Other projects">Outros projetos</h3>
+<details class="row"><summary><span class="nm">Descomplica</span><span class="st">Python, Claude API, Citações</span><span class="yr">2026</span></summary><div class="in"><p data-en="Upload a contract or a letter from the bank or social security and understand it in plain Portuguese: what it says, what you need to do and by when, fees and fines, and clauses that may be abusive under consumer law. Then chat with the document.">Envie um contrato ou uma carta do banco ou do INSS e entenda em português simples: o que diz, o que você precisa fazer e até quando, multas e taxas, e cláusulas que podem ser abusivas pelo Código de Defesa do Consumidor. Depois, converse com o documento.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
+              <li data-en="PDFs read natively by the model, with no extraction library">PDF lido direto pelo modelo, sem biblioteca de extração</li>
+              <li data-en="Chat answers cite the exact passage and page, so they can be checked">Respostas do chat citam o trecho e a página exatos, para poderem ser conferidas</li>
+              <li data-en="Prompt caching: follow-up questions reread the PDF at about 10% of the cost">Prompt caching: as perguntas seguintes releem o PDF por cerca de 10% do custo</li>
+              <li data-en="Nested structured outputs for deadlines, fees and warnings">Structured outputs aninhados para prazos, multas e alertas</li>
+              <li data-en="Responsible wording: “may be abusive”, pointing to consumer-protection services, never legal advice">Linguagem responsável: "pode ser abusiva", indicação de Procon e Defensoria, nunca aconselhamento jurídico</li>
+            </ul><ul class="stack"><li>Python</li><li>Claude API</li><li data-en="Citations">Citações</li><li>Prompt caching</li><li>Streamlit</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/descomplica-documentos" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm" data-en="Statement X-Ray">Raio-X do Extrato</span><span class="st">Python, Claude API, Streamlit</span><span class="yr">2026</span></summary><div class="in"><p data-en="Upload your bank's CSV and find the subscriptions you forgot you pay for, with what each one costs per year, spending by category and personalised tips.">Envie o CSV do banco e descubra as assinaturas que você esqueceu que paga, quanto cada uma custa por ano, os gastos por categoria e dicas personalizadas.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
+              <li data-en="Recurring-charge detection as a tested algorithm, no AI: same merchant, stable amount, once a month">Detecção de cobranças recorrentes por algoritmo testado, sem IA: mesmo lugar, valor estável, uma vez por mês</li>
+              <li data-en="Parser for messy real bank exports: account or card, comma or semicolon, Brazilian number format, latin-1">Leitor de exportações reais e bagunçadas: conta ou cartão, vírgula ou ponto e vírgula, número no formato brasileiro, latin-1</li>
+              <li data-en="Privacy by design: the AI only sees merchant names, then aggregated totals">Privacidade por design: a IA só vê nomes de estabelecimentos e, depois, totais agregados</li>
+              <li data-en="Token savings: 232 transactions become 16 unique names in one call">Economia de tokens: 232 transações viram 16 nomes únicos em uma chamada</li>
+              <li data-en="Graceful degradation: subscriptions still show if the API is down">Degradação graciosa: as assinaturas continuam aparecendo se a API cair</li>
+            </ul><ul class="stack"><li>Python</li><li>Claude API</li><li>Streamlit</li><li>CSV</li><li>Pydantic</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/raio-x-financeiro" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">AI Freestyle</span><span class="st">Next.js, React, TypeScript</span><span class="yr">2026</span></summary><div class="in"><p data-en="A Brazilian freestyle rap battle against an AI: low-poly 3D arena, 90 BPM boom-bap beat, an opponent MC that rhymes in Portuguese and a judge that scores by category.">Batalha de freestyle brasileira contra uma IA: arena 3D low-poly, beat boom-bap a 90 BPM, um MC adversário que rima em português e um juiz que dá nota por categoria.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="3D arena with React Three Fiber and a beat driven by Tone.js">Arena 3D com React Three Fiber e beat sincronizado com Tone.js</li>
               <li data-en="Swappable AI providers: keyless mock, free local Ollama, or OpenAI">Provedores de IA trocáveis: mock sem chave, Ollama local e grátis, ou OpenAI</li>
               <li data-en="Opponent voice with fallback: local Kokoro, Edge neural, OpenAI and speechSynthesis">Voz do adversário com fallback: Kokoro local, Edge neural, OpenAI e speechSynthesis</li>
               <li data-en="Answer by text or microphone (Whisper)">Resposta por texto ou microfone (Whisper)</li>
               <li data-en="Zod-validated routes and a Zustand state machine, tested with Vitest">Rotas validadas com Zod e máquina de estados em Zustand, com testes em Vitest</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">Next.js</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Three.js</li><li style="--c:var(--r-common)">Tone.js</li><li style="--c:var(--r-legend)">Ollama</li><li style="--c:var(--r-legend)">OpenAI</li><li style="--c:var(--r-common)">Zod</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/ai-freestyle" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-ilha" role="tabpanel" aria-labelledby="t-ilha">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>Ilha Náufraga</h3>
-            <p data-en="A survival game on a tropical archipelago that runs straight in the browser with no build step: gather, craft, fish, farm, build a raft and relight the lighthouse to get rescued.">Jogo de sobrevivência num arquipélago tropical que roda direto no navegador, sem etapa de build: coletar, fabricar, pescar, plantar, montar uma jangada e reacender o farol para ser resgatado.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Three.js</li><li>Tone.js</li><li>Ollama</li><li>OpenAI</li><li>Zod</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/ai-freestyle" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">Ilha Náufraga</span><span class="st">Three.js, JavaScript, WebSocket</span><span class="yr">2026</span></summary><div class="in"><p data-en="A survival game on a tropical archipelago that runs straight in the browser with no build step: gather, craft, fish, farm, build a raft and relight the lighthouse to get rescued.">Jogo de sobrevivência num arquipélago tropical que roda direto no navegador, sem etapa de build: coletar, fabricar, pescar, plantar, montar uma jangada e reacender o farol para ser resgatado.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="Ocean with Gerstner waves, sky, weather and textures generated in code">Oceano com ondas de Gerstner, céu, clima e texturas gerados por código</li>
               <li data-en="Character with procedural animation and AI-generated 3D models (Meshy)">Personagem com animação procedural e modelos 3D gerados com IA (Meshy)</li>
               <li data-en="Modular raft, diving, cave, fishing, farming and six skills">Jangada modular, mergulho, caverna, pesca, plantio e seis habilidades</li>
               <li data-en="Online mode with a shared world over WebSocket">Modo online com mundo compartilhado via WebSocket</li>
               <li data-en="Dynamic resolution and chunk culling to hold the frame rate">Resolução dinâmica e culling por blocos para manter o FPS</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">Three.js</li><li style="--c:var(--r-rare)">JavaScript</li><li style="--c:var(--r-legend)">WebSocket</li><li style="--c:var(--r-legend)">Node.js</li><li style="--c:var(--r-common)">WebAudio</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/stranded-island" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-cv" role="tabpanel" aria-labelledby="t-cv">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>Curriculum Generator</h3>
-            <p data-en="An AI resume generator: imports a LinkedIn profile or an existing resume, analyses the job post and writes a tailored version, with a match analysis and PDF or Word export.">Gerador de currículos com IA: importa o perfil do LinkedIn ou um currículo existente, analisa a vaga e gera uma versão adaptada, com análise de compatibilidade e exportação em PDF ou Word.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>Three.js</li><li>JavaScript</li><li>WebSocket</li><li>Node.js</li><li>WebAudio</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/stranded-island" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">Curriculum Generator</span><span class="st">Next.js, React, TypeScript</span><span class="yr">2026</span></summary><div class="in"><p data-en="An AI resume generator: imports a LinkedIn profile or an existing resume, analyses the job post and writes a tailored version, with a match analysis and PDF or Word export.">Gerador de currículos com IA: importa o perfil do LinkedIn ou um currículo existente, analisa a vaga e gera uma versão adaptada, com análise de compatibilidade e exportação em PDF ou Word.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="PDF and DOCX parsing to extract the profile">Leitura de PDF e DOCX para extrair o perfil</li>
               <li data-en="Job analysis, match and generation with Llama 3.3 via Groq">Análise da vaga, match e geração com Llama 3.3 via Groq</li>
               <li data-en="Editor, side-by-side comparison and four templates, in Portuguese and English">Editor, comparação lado a lado e quatro templates, em português e inglês</li>
               <li data-en="PDF (jsPDF) and DOCX export">Exportação em PDF (jsPDF) e DOCX</li>
               <li data-en="Accounts with bcrypt, sessions and history in Prisma and SQLite">Contas com bcrypt, sessões e histórico em Prisma e SQLite</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">Next.js</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Tailwind</li><li style="--c:var(--r-epic)">Prisma</li><li style="--c:var(--r-epic)">SQLite</li><li style="--c:var(--r-legend)">Groq</li><li style="--c:var(--r-common)">jsPDF</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/curriculum-generator" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-ar" role="tabpanel" aria-labelledby="t-ar">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>Ar</h3>
-            <p data-en="A desktop widget that controls a Midea air conditioner over the local network: it sits in the corner of the screen and handles power, mode, temperature and fan without reaching for the phone.">Widget de desktop que controla o ar-condicionado Midea pela rede local: fica no canto da tela e liga, desliga, troca modo, temperatura e ventilação sem abrir o celular.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>Next.js</li><li>React</li><li>TypeScript</li><li>Tailwind</li><li>Prisma</li><li>SQLite</li><li>Groq</li><li>jsPDF</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/curriculum-generator" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">Ar</span><span class="st">Python, asyncio, pywebview</span><span class="yr">2026</span></summary><div class="in"><p data-en="A desktop widget that controls a Midea air conditioner over the local network: it sits in the corner of the screen and handles power, mode, temperature and fan without reaching for the phone.">Widget de desktop que controla o ar-condicionado Midea pela rede local: fica no canto da tela e liga, desliga, troca modo, temperatura e ventilação sem abrir o celular.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="Talks to the unit directly on the LAN; the cloud is only used at sign-in">Comunicação direta com o aparelho na LAN; a nuvem só é usada no login</li>
               <li data-en="HTML/CSS interface inside pywebview, frameless and always on top">Interface em HTML/CSS dentro do pywebview, sem moldura e sempre visível</li>
               <li data-en="Compact and expanded views, off timer, eco and turbo shortcuts">Modos compacto e expandido, timer de desligar e atalhos de eco e turbo</li>
               <li data-en="Packaged as an .exe with PyInstaller">Empacotado como .exe com PyInstaller</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-legend)">asyncio</li><li style="--c:var(--r-rare)">pywebview</li><li style="--c:var(--r-unc)">PyInstaller</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/midea-ar-widget" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-zt" role="tabpanel" aria-labelledby="t-zt">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>Zoom Caption Translator</h3>
-            <p data-en="A Chrome extension that reads Zoom web captions and shows a live translation in a floating overlay over the meeting.">Extensão do Chrome que lê as legendas do Zoom web e mostra a tradução em tempo real num overlay flutuante por cima da reunião.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>Python</li><li>asyncio</li><li>pywebview</li><li>PyInstaller</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/midea-ar-widget" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">Zoom Caption Translator</span><span class="st">TypeScript, WXT, Chrome Extensions</span><span class="yr">2026</span></summary><div class="in"><p data-en="A Chrome extension that reads Zoom web captions and shows a live translation in a floating overlay over the meeting.">Extensão do Chrome que lê as legendas do Zoom web e mostra a tradução em tempo real num overlay flutuante por cima da reunião.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="MutationObserver that follows captions as they appear">MutationObserver que acompanha as legendas conforme aparecem</li>
               <li data-en="Free on-device translation with Chrome's Translator API, or OpenAI">Tradução grátis e local com a Translator API do Chrome, ou OpenAI</li>
               <li data-en="Draggable overlay, popup and options page">Overlay arrastável, popup e página de opções</li>
               <li data-en="Built in TypeScript with WXT (Manifest V3)">Construída em TypeScript com WXT (Manifest V3)</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">WXT</li><li style="--c:var(--r-unc)">Chrome Extensions</li><li style="--c:var(--r-legend)">OpenAI</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/zoom-caption-translator" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-vh" role="tabpanel" aria-labelledby="t-vh">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>Monitor de vagas</h3>
-            <p data-en="A bot that checks Booking and Airbnb every few minutes and pings Telegram when a new stay shows up for the chosen dates. Built for a real need on a busy weekend.">Robô que consulta Booking e Airbnb a cada poucos minutos e avisa no Telegram quando aparece hospedagem nova para as datas escolhidas. Nasceu de uma necessidade real numa data concorrida.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>TypeScript</li><li>WXT</li><li>Chrome Extensions</li><li>OpenAI</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/zoom-caption-translator" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">Monitor de vagas</span><span class="st">Python, Playwright, Telegram Bot API</span><span class="yr">2026</span></summary><div class="in"><p data-en="A bot that checks Booking and Airbnb every few minutes and pings Telegram when a new stay shows up for the chosen dates. Built for a real need on a busy weekend.">Robô que consulta Booking e Airbnb a cada poucos minutos e avisa no Telegram quando aparece hospedagem nova para as datas escolhidas. Nasceu de uma necessidade real numa data concorrida.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="Scraping with Playwright, one provider per site">Scraping com Playwright, um provider por site</li>
               <li data-en="Baseline and diff so only new listings trigger alerts">Baseline e diff para avisar só de vagas novas</li>
               <li data-en="Telegram alerts plus a warning when a source keeps failing">Alertas no Telegram e aviso quando uma fonte falha várias vezes</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-unc)">Playwright</li><li style="--c:var(--r-legend)">Telegram Bot API</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/vagas-hotel-monitor" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-ec" role="tabpanel" aria-labelledby="t-ec">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2026, personal project">2026, projeto pessoal</span>
-            <h3>English Coach</h3>
-            <p data-en="An AI English conversation tutor: you speak into the microphone and get grammar corrections, pronunciation scores and vocabulary tips across ten everyday scenarios.">Tutor de conversação em inglês com IA: a pessoa fala pelo microfone e recebe correção de gramática, nota de pronúncia e sugestões de vocabulário, em dez cenários do dia a dia.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
-              <li data-en=".NET 9 API with EF Core and PostgreSQL">API em .NET 9 com EF Core e PostgreSQL</li>
-              <li data-en="Voice conversation with OpenAI transcription, GPT and TTS">Conversa por voz com transcrição, GPT e TTS da OpenAI</li>
-              <li data-en="Session summary with a CEFR level estimate">Resumo da sessão com estimativa de nível CEFR</li>
-              <li data-en="Progress dashboard with Recharts, XP, streaks and achievements">Painel de progresso com Recharts, XP, sequências e conquistas</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-legend)">C#</li><li style="--c:var(--r-legend)">.NET</li><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Tailwind</li><li style="--c:var(--r-epic)">PostgreSQL</li><li style="--c:var(--r-legend)">OpenAI</li><li style="--c:var(--r-unc)">Docker</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/english-coach-ai" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-map" role="tabpanel" aria-labelledby="t-map">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2025, personal project">2025, projeto pessoal</span>
-            <h3>Map Tracker</h3>
-            <p data-en="A panel to follow where a vehicle is. Each signed-in user records positions, and the map shows the latest one.">Painel para acompanhar onde um veículo está. Cada usuário autenticado registra posições, e o mapa mostra a mais recente.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>Python</li><li>Playwright</li><li>Telegram Bot API</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/vagas-hotel-monitor" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">Map Tracker</span><span class="st">React, TypeScript, Material UI</span><span class="yr">2025</span></summary><div class="in"><p data-en="A panel to follow where a vehicle is. Each signed-in user records positions, and the map shows the latest one.">Painel para acompanhar onde um veículo está. Cada usuário autenticado registra posições, e o mapa mostra a mais recente.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="Sign-up and sign-in screens in React and Material UI">Telas de cadastro e login em React e Material UI</li>
               <li data-en="REST API in Django REST Framework, with routes that require authentication">API REST em Django REST Framework, com rotas que exigem autenticação</li>
               <li data-en="Position history per user and an endpoint for the latest one">Histórico de posições por usuário e endpoint da posição mais recente</li>
               <li data-en="Map with Leaflet and OpenStreetMap and a custom vehicle marker">Mapa com Leaflet e OpenStreetMap e marcador próprio do veículo</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-rare)">Material UI</li><li style="--c:var(--r-rare)">Leaflet</li><li style="--c:var(--r-legend)">Django REST</li><li style="--c:var(--r-legend)">Python</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/map-tracker" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-ig" role="tabpanel" aria-labelledby="t-ig">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2025, personal project">2025, projeto pessoal</span>
-            <h3>Instagram Follower Checker</h3>
-            <p data-en="A script that lists who you follow on Instagram but doesn't follow you back, with manual sign-in in the browser so it never asks for your password.">Script que mostra quem você segue no Instagram e não te segue de volta, com login manual no navegador para nunca pedir a senha.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>React</li><li>TypeScript</li><li>Material UI</li><li>Leaflet</li><li>Django REST</li><li>Python</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/map-tracker" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">Instagram Follower Checker</span><span class="st">Python, Selenium, Instaloader</span><span class="yr">2025</span></summary><div class="in"><p data-en="A script that lists who you follow on Instagram but doesn't follow you back, with manual sign-in in the browser so it never asks for your password.">Script que mostra quem você segue no Instagram e não te segue de volta, com login manual no navegador para nunca pedir a senha.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="Manual sign-in in a Selenium-driven Chrome">Login manual num Chrome controlado pelo Selenium</li>
               <li data-en="Session cookies reused in Instaloader to fetch the lists">Cookies reaproveitados no Instaloader para buscar as listas</li>
               <li data-en="Set difference between followers and following">Diferença entre seguidores e seguindo</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-unc)">Selenium</li><li style="--c:var(--r-common)">Instaloader</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/instagram-follower-checker" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-gdm" role="tabpanel" aria-labelledby="t-gdm">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2023, personal project">2023, projeto pessoal</span>
-            <h3>GDM ERP</h3>
-            <p data-en="A small ERP for a business that sells by the square metre: it records customers, builds quotes, turns them into PDFs and keeps track of what's been accepted and paid.">Um pequeno ERP para um negócio que vende por metro quadrado: cadastra clientes, monta orçamentos, gera o PDF e acompanha o que foi aceito e pago.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>Python</li><li>Selenium</li><li>Instaloader</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/instagram-follower-checker" data-en="Source code">Código</a></div></div></details>
+<details class="row"><summary><span class="nm">GDM ERP</span><span class="st">Angular, TypeScript, Django REST</span><span class="yr">2023</span></summary><div class="in"><p data-en="A small ERP for a business that sells by the square metre: it records customers, builds quotes, turns them into PDFs and keeps track of what's been accepted and paid.">Um pequeno ERP para um negócio que vende por metro quadrado: cadastra clientes, monta orçamentos, gera o PDF e acompanha o que foi aceito e pago.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="Angular front end with Material, side menu and forms with validation">Front-end em Angular com Material, menu lateral e formulários com validação</li>
               <li data-en="Quotes built from items with height, width, quantity and price per m²">Orçamentos montados com itens, altura, largura, quantidade e valor por m²</li>
               <li data-en="PDF export of the quote with jsPDF and html2canvas">Exportação do orçamento em PDF com jsPDF e html2canvas</li>
               <li data-en="Django REST API for customers and quotes, tracking acceptance and payment">API em Django REST para clientes e orçamentos, com controle de aceite e pagamento</li>
               <li data-en="Accounts receivable screen to mark quotes as paid">Tela de contas a receber para marcar orçamentos como pagos</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">Angular</li><li style="--c:var(--r-rare)">TypeScript</li><li style="--c:var(--r-legend)">Django REST</li><li style="--c:var(--r-legend)">Python</li><li style="--c:var(--r-common)">jsPDF</li></ul>
-            <div class="qlinks">
-              <a class="btn" href="https://github.com/guilhermemiserski/gdm-frontend" data-en="Front-end code">Código do front</a>
-              <a class="btn" href="https://github.com/guilhermemiserski/gdm-backend" data-en="Back-end code">Código do back</a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel quest" id="q-pl" role="tabpanel" aria-labelledby="t-pl">
-        <div class="qbody">
-          <div>
-            <span class="tag side" data-en="Side quest">Missão secundária</span>
-            <span class="qmeta" data-en="2023, personal project">2023, projeto pessoal</span>
-            <h3>Playlistfy</h3>
-            <p data-en="A Spotify playlist generator. You pick one song and the app builds a playlist of similar tracks straight into your account.">Gerador de playlists para o Spotify. Você escolhe uma música e o app monta uma playlist de faixas parecidas direto na sua conta.</p>
-            <h4 data-en="What I did">O que eu fiz</h4>
-            <ul class="did">
+            </ul><ul class="stack"><li>Angular</li><li>TypeScript</li><li>Django REST</li><li>Python</li><li>jsPDF</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/gdm-frontend" data-en="Front-end code">Código do front</a>
+              <a href="https://github.com/guilhermemiserski/gdm-backend" data-en="Back-end code">Código do back</a></div></div></details>
+<details class="row"><summary><span class="nm">Playlistfy</span><span class="st">React, JavaScript, Spotify Web API</span><span class="yr">2023</span></summary><div class="in"><p data-en="A Spotify playlist generator. You pick one song and the app builds a playlist of similar tracks straight into your account.">Gerador de playlists para o Spotify. Você escolhe uma música e o app monta uma playlist de faixas parecidas direto na sua conta.</p><b class="lbl" data-en="What I built">O que eu fiz</b><ul class="did">
               <li data-en="Sign-in with the Spotify account (OAuth)">Login com a conta do Spotify (OAuth)</li>
               <li data-en="Shows the user's top artists and tracks">Mostra os artistas e músicas mais ouvidos do usuário</li>
               <li data-en="Song search and suggestions from a seed track">Busca de músicas e sugestões a partir de uma faixa escolhida</li>
               <li data-en="Creates the playlist in the user's account">Cria a playlist na conta do usuário</li>
-            </ul>
-          </div>
-          <div class="side">
-            <span class="loot" data-en="Rewards">Recompensas</span>
-            <ul class="items"><li style="--c:var(--r-rare)">React</li><li style="--c:var(--r-rare)">JavaScript</li><li style="--c:var(--r-epic)">Spotify Web API</li><li style="--c:var(--r-unc)">OAuth</li></ul>
-            <div class="qlinks"><a class="btn" href="https://github.com/guilhermemiserski/playlistfy" data-en="Source code">Código</a></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+            </ul><ul class="stack"><li>React</li><li>JavaScript</li><li>Spotify Web API</li><li>OAuth</li></ul><div class="links"><a href="https://github.com/guilhermemiserski/playlistfy" data-en="Source code">Código</a></div></div></details>
+  </div>
+</div></section>
 
-  <section class="wrap" id="inventario">
-    <div class="title"><h2 data-en="Inventory">Inventário<small data-en="Pick an item to see where I've used it. Colour marks the category, not a skill score.">Escolha um item para ver onde já usei. A cor indica a categoria, não uma nota.</small></h2></div>
-    <div class="panel inv">
-      <div class="filters" role="group" aria-label="Filtrar por categoria" data-en-aria="Filter by category">
-        <button type="button" data-filter="all" aria-pressed="true" data-en="All">Todos</button>
-        <button type="button" data-filter="back" aria-pressed="false" style="--c:var(--r-legend)">Back-end</button>
-        <button type="button" data-filter="ui" aria-pressed="false" style="--c:var(--r-rare)">Interface</button>
-        <button type="button" data-filter="data" aria-pressed="false" style="--c:var(--r-epic)" data-en="Data">Dados</button>
-        <button type="button" data-filter="infra" aria-pressed="false" style="--c:var(--r-unc)">Infra</button>
-      </div>
-      <div class="inv-body">
-        <ul class="bag" id="bag">
-          <li><button type="button" data-cat="back" data-used="pro ec">C#</button></li>
-          <li><button type="button" data-cat="back" data-used="pro ec">.NET</button></li>
-          <li><button type="button" data-cat="back" data-used="pro ec">ASP.NET Core</button></li>
-          <li><button type="button" data-cat="back" data-used="pai gol dsc rx lab map gdm ar vh ig">Python</button></li>
-          <li><button type="button" data-cat="back" data-used="pai">FastAPI</button></li>
-          <li><button type="button" data-cat="back" data-used="map gdm">Django REST</button></li>
-          <li><button type="button" data-cat="back" data-used="pro pai map gdm eld cv ec">REST APIs</button></li>
-          <li><button type="button" data-cat="back" data-used="pro"><span data-en="Micro&shy;services">Micros&shy;servi&shy;ços</span></button></li>
-          <li><button type="button" data-cat="back" data-used="eld ilha">Node.js</button></li>
-          <li><button type="button" data-cat="back" data-used="eld ilha">WebSocket</button></li>
-          <li><button type="button" data-cat="back" data-used="pai gol dsc rx lab frs cv zt ec"><span data-en="LLMs and generative AI">LLMs e IA generativa</span></button></li>
-          <li><button type="button" data-cat="back" data-used="gol dsc rx lab">Claude API</button></li>
-          <li><button type="button" data-cat="back" data-used="lab">RAG</button></li>
-          <li><button type="button" data-cat="back" data-used="lab">Fine-tuning (QLoRA)</button></li>
-          <li><button type="button" data-cat="back" data-used="lab"><span data-en="AI agents and MCP">Agentes de IA e MCP</span></button></li>
-          <li><button type="button" data-cat="ui" data-used="pro pai map pl eld frs ec">React</button></li>
-          <li><button type="button" data-cat="ui" data-used="pro gdm">Angular</button></li>
-          <li><button type="button" data-cat="ui" data-used="pro pai map gdm eld frs cv zt ec">TypeScript</button></li>
-          <li><button type="button" data-cat="ui" data-used="pro pl ilha">JavaScript</button></li>
-          <li><button type="button" data-cat="ui" data-used="pai frs cv">Next.js</button></li>
-          <li><button type="button" data-cat="ui" data-used="pai frs cv ec">Tailwind</button></li>
-          <li><button type="button" data-cat="ui" data-used="map">Material UI</button></li>
-          <li><button type="button" data-cat="ui" data-used="gol dsc rx">Streamlit</button></li>
-          <li><button type="button" data-cat="ui" data-used="eld frs ilha">Three.js</button></li>
-          <li><button type="button" data-cat="data" data-used="pro">SQL Server</button></li>
-          <li><button type="button" data-cat="data" data-used="pro pai ec">PostgreSQL</button></li>
-          <li><button type="button" data-cat="data" data-used="eld cv lab">SQLite</button></li>
-          <li><button type="button" data-cat="data" data-used="cv">Prisma</button></li>
-          <li><button type="button" data-cat="infra" data-used="pro pai gol dsc rx lab map gdm pl eld frs ilha cv ar zt vh ec ig">Git</button></li>
-          <li><button type="button" data-cat="infra" data-used="pro pai eld ec">Docker</button></li>
-          <li><button type="button" data-cat="infra" data-used="pro">CI/CD</button></li>
-          <li><button type="button" data-cat="infra" data-used="pai eld vh">Playwright</button></li>
-        </ul>
-        <aside class="card" id="item-card" aria-live="polite">
-          <div class="card-icon" id="card-icon"></div>
-          <h3 id="card-name"></h3>
-          <p class="card-cat" id="card-cat"></p>
-          <p class="card-label" data-en="Used in">Usado em</p>
-          <ul class="card-used" id="card-used"></ul>
-        </aside>
-      </div>
-      <div class="passives">
-        <p class="card-label" data-en="Passive skills">Habilidades passivas</p>
-        <ul><li>Clean Code</li><li>SOLID</li><li data-en="Software architecture">Arquitetura de software</li><li>Scrum</li><li>Kanban</li></ul>
-      </div>
-    </div>
-  </section>
+<section id="tecnologias"><div class="wrap">
+  <h2 data-en="Technologies">Tecnologias</h2>
+  <div>
+    <p class="muted" style="margin-bottom:1.75rem" data-en="In bold, the technologies I use at work.">Em negrito, as tecnologias que uso no trabalho.</p>
+    <dl class="tech">
+      <div><dt>Back-end</dt><dd><b>C#, .NET, ASP.NET Core, REST APIs, <span data-en="microservices">microsserviços</span></b>, Python, FastAPI, Django REST, Node.js, WebSocket</dd></div>
+      <div><dt data-en="Front end">Front-end</dt><dd><b>React, Angular, TypeScript, JavaScript</b>, Next.js, Tailwind, Material UI, Streamlit, Three.js</dd></div>
+      <div><dt data-en="Data">Dados</dt><dd><b>SQL Server, PostgreSQL</b>, SQLite, Prisma</dd></div>
+      <div><dt data-en="Infrastructure and testing">Infraestrutura e testes</dt><dd><b>Git, Docker, CI/CD</b>, Playwright</dd></div>
+      <div><dt data-en="Applied AI">IA aplicada</dt><dd>Claude API, RAG, fine-tuning (QLoRA), <span data-en="AI agents and MCP">agentes de IA e MCP</span></dd></div>
+      <div><dt data-en="Practices">Práticas</dt><dd>Clean Code, SOLID, <span data-en="software architecture">arquitetura de software</span>, Scrum, Kanban</dd></div>
+    </dl>
+  </div>
+</div></section>
 
-  <section class="wrap" id="jornada">
-    <div class="title"><h2 data-en="Journey">Jornada</h2></div>
-    <ol class="journey">
-      <li><span class="node"></span><div class="panel stop"><h3>Tech6 Group</h3><span class="what">Fullstack Developer</span><time data-en="From Mar 2025">a partir de mar 2025</time></div></li>
-      <li><span class="node"></span><div class="panel stop"><h3>Softfocus</h3><span class="what">Fullstack Developer</span><time data-en="Mar 2024 to Mar 2025">mar 2024 a mar 2025</time></div></li>
-      <li><span class="node"></span><div class="panel stop"><h3>Softfocus</h3><span class="what">Fullstack Developer Jr.</span><time data-en="Aug 2022 to Mar 2024">ago 2022 a mar 2024</time></div></li>
-      <li><span class="node"></span><div class="panel stop"><h3>Coasul Cooperativa Agroindustrial</h3><span class="what" data-en="Administrative assistant">Assistente administrativo</span><time data-en="Apr 2016 to Mar 2018">abr 2016 a mar 2018</time></div></li>
-    </ol>
-  </section>
+<section id="formacao"><div class="wrap">
+  <h2 data-en="Education">Formação</h2>
+  <div class="edu">
+    <h3 data-en="Systems Analysis and Development">Análise e Desenvolvimento de Sistemas</h3>
+    <p class="muted" data-en="Centro Universitário de Pato Branco (UNIDEP), 2021 to 2023">Centro Universitário de Pato Branco (UNIDEP), 2021 a 2023</p>
+    <h3 class="c" data-en="Certifications">Certificações</h3>
+    <ul class="certs"><li>Spread Fullstack Developer</li><li>Flutter: criando um app</li><li>Git e GitHub: controle e compartilhe seu código</li><li>Introdução à criação de websites com HTML5 e CSS3</li><li>Introduction to Cybersecurity</li></ul>
+  </div>
+</div></section>
 
-  <section class="wrap" id="treinamento">
-    <div class="title"><h2 data-en="Training and achievements">Treinamento e conquistas<small data-en="Degree, practice on GitHub and certifications.">Formação, prática no GitHub e certificações.</small></h2></div>
-    <div class="train">
-      <div class="panel academy">
-        <h3 data-en="Academy">Academia</h3>
-        <p class="degree" data-en="Systems Analysis and Development">Análise e Desenvolvimento de Sistemas</p>
-        <p class="muted" data-en="Centro Universitário de Pato Branco (UNIDEP), 2021 to 2023">Centro Universitário de Pato Branco (UNIDEP), 2021 a 2023</p>
-        <div class="bar" style="--c:var(--xp)"><i style="--v:100%"></i></div>
-        <div class="bar-label"><span data-en="Course completed">Curso concluído</span><span>100%</span></div>
-      </div>
-
-      <div class="panel gh" id="gh">
-        <div class="gh-head">
-          <h3 data-en="Training grounds on GitHub">Campo de treino no GitHub</h3>
-          <a class="btn" href="https://github.com/guilhermemiserski" data-en="See profile">Ver perfil</a>
-        </div>
-        <dl class="ghstats">
-          <div><dt data-en="Public repositories">Repositórios públicos</dt><dd id="gh-repos">29</dd></div>
-          <div><dt data-en="On GitHub since">No GitHub desde</dt><dd id="gh-since">2017</dd></div>
-          <div><dt data-en="Latest activity">Última atividade</dt><dd id="gh-last">personal-ai</dd></div>
-        </dl>
-        <h4 data-en="Languages across my repositories">Linguagens nos meus repositórios</h4>
-        <ul class="langs" id="gh-langs"></ul>
-        <p class="gh-note"><span data-en="Company work (C# and .NET) lives in private repositories.">Trabalhos de empresa (C# e .NET) ficam em repositórios privados.</span> <span id="gh-status"></span></p>
-      </div>
-    </div>
-
-    <div class="panel trophies">
-      <h3 data-en="Achievements unlocked">Conquistas desbloqueadas</h3>
-      <ul class="badges" id="badges">
-        <li data-ev="dio"><div><b>Spread Fullstack Developer</b><small data-en="Certification">Certificação</small><a class="ev" href="https://github.com/guilhermemiserski?tab=repositories&amp;q=dio"></a></div></li>
-        <li data-ev="flutter"><div><b>Flutter: criando um app</b><small data-en="Certification">Certificação</small><a class="ev" href="https://github.com/guilhermemiserski?tab=repositories&amp;q=flutter"></a></div></li>
-        <li data-ev="repos"><div><b>Git e GitHub: controle e compartilhe seu código</b><small data-en="Certification">Certificação</small><a class="ev" href="https://github.com/guilhermemiserski?tab=repositories"></a></div></li>
-        <li data-ev="web"><div><b>Introdução à criação de websites com HTML5 e CSS3</b><small data-en="Certification">Certificação</small><a class="ev" href="https://github.com/guilhermemiserski?tab=repositories&amp;language=html"></a></div></li>
-        <li><div><b>Introduction to Cybersecurity</b><small data-en="Certification">Certificação</small></div></li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="wrap" id="contato">
-    <div class="panel talk">
-      <svg class="sprite" data-sprite viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true"></svg>
-      <div>
-        <h2 data-en="Join the party?">Bora formar uma party?</h2>
-        <p data-en="Open to new opportunities and conversations. Pick an option:">Aberto a novas oportunidades e conversas. Escolha uma opção:</p>
-        <ul class="choices">
-          <li><a href="mailto:guilhermemiserski@hotmail.com">guilhermemiserski@hotmail.com <small>E-mail</small></a></li>
-          <li><a href="https://www.linkedin.com/in/guilhermemiserski/">in/guilhermemiserski <small>LinkedIn</small></a></li>
-          <li><a href="https://github.com/guilhermemiserski">github.com/guilhermemiserski <small>GitHub</small></a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
+<section id="contato" class="contact"><div class="wrap" style="display:block">
+  <h2 data-en="Let's talk">Vamos conversar</h2>
+  <p style="margin-top:.6rem" data-en="I'm open to new opportunities.">Estou aberto a novas oportunidades.</p>
+  <ul class="ways">
+    <li><span data-en="Email">E-mail</span><a href="mailto:guilhermemiserski@hotmail.com">guilhermemiserski@hotmail.com</a></li>
+    <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/guilhermemiserski/">in/guilhermemiserski</a></li>
+    <li><span>GitHub</span><a href="https://github.com/guilhermemiserski">github.com/guilhermemiserski</a></li>
+  </ul>
+</div></section>
 </main>
-
-<footer class="wrap" data-en="Game saved. © 2026 Guilherme Miserski">Jogo salvo. © 2026 Guilherme Miserski</footer>
+<footer class="wrap">© 2026 Guilherme Miserski</footer>
 
 <script>
-const root=document.documentElement, langBtn=document.getElementById('lang'), themeBtn=document.getElementById('theme');
+const root=document.documentElement,$=id=>document.getElementById(id);
 const store={get:k=>{try{return localStorage.getItem(k)}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}}};
-const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 let lang=store.get('lang')||(navigator.language.startsWith('pt')?'pt':'en');
-
-// 16x16 sprite: developer with a laptop (swap for a photo if you prefer)
-const SPRITE=["......kkkk......","....kkhhhhkk....","...khhhhhhhhk...","...khhsssshhk...","...khsesssesk...","...kssssssssk...","....kssmmssk....",".....kssssk.....","...kkttttttkk...","..kttttttttttk..",".kttkllllllkttk.",".ktkllllggllktk.",".kskllllllllksk.","..kkkkkkkkkkkk..","...kttk..kttk...","...kkkk..kkkk..."];
-const PAL={k:'#1B1626',h:'#4A2F1F',s:'#F1C27D',e:'#1B1626',m:'#B5655A',t:'#4EA8F2',l:'#C9CCD6',g:'#6BD36B'};
-const spriteSVG='<rect class="spark" x="1" y="3" width="1" height="1"/><rect class="spark" x="14" y="2" width="1" height="1"/><rect class="spark" x="13" y="6" width="1" height="1"/><g class="hero" style="transform-origin:8px 16px">'+SPRITE.map((row,y)=>[...row].map((c,x)=>PAL[c]?`<rect${c==='g'?' class="screen"':''} x="${x}" y="${y}" width="1.02" height="1.02" fill="${PAL[c]}"/>`:'').join('')).join('')+'</g>';
-document.querySelectorAll('[data-sprite]').forEach(s=>s.insertAdjacentHTML('beforeend',spriteSVG));
-document.querySelectorAll('.portrait').forEach(p=>p.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;p.classList.add('poke');setTimeout(()=>p.classList.remove('poke'),1500)}));
-
-// achievement icon: pixel trophy
-const TROPHY='<svg viewBox="0 0 10 10" aria-hidden="true"><path fill="var(--gold)" d="M2 1h6v1h2v2H9v1H8v1H7v1H6v1h1v1H3V8h1V7H3V6H2V5H1V4H0V2h2zM1 2v2h1V2zm7 0v2h1V2z"/><path fill="var(--panel)" d="M4 2h1v3H4z"/></svg>';
-document.querySelectorAll('#badges li').forEach(li=>li.insertAdjacentHTML('afterbegin',TROPHY));
-
-// level = full years since the first dev job (Aug 2022); XP = progress to the next anniversary
-(()=>{const now=new Date();let lv=now.getFullYear()-2022; if(now<new Date(now.getFullYear(),7,1)) lv--;
-  const last=new Date(2022+lv,7,1),next=new Date(2023+lv,7,1),pct=Math.round((now-last)/(next-last)*100);
-  document.getElementById('lvl').textContent=lv; document.getElementById('yrs').textContent=lv; document.getElementById('yrs2').textContent=lv; document.getElementById('xp').style.setProperty('--v',pct+'%');
-  document.getElementById('xp-txt').textContent=pct+'%';
-})();
-
-// quest log tabs: click or arrow keys pick a quest; without JS every quest stays open
-(()=>{const tabs=[...document.querySelectorAll('.qlist [role=tab]')];
-  function pick(tab,focus){tabs.forEach(t=>{const on=t===tab;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;
-    document.getElementById(t.getAttribute('aria-controls')).hidden=!on});
-    if(focus){tab.focus();tab.scrollIntoView({block:'nearest',inline:'nearest'})}}
-  tabs.forEach((t,i)=>{t.onclick=()=>pick(t);t.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];
-    if(d){e.preventDefault();pick(tabs[(i+d+tabs.length)%tabs.length],true)}}});
-  pick(tabs[0]);
-})();
-
+// full years since the first dev job (Aug 2022)
+{const n=new Date();$('yrs').textContent=n.getFullYear()-2022-(n.getMonth()<7?1:0)}
 function labels(){
-  const en=lang==='en', dark=root.dataset.theme==='dark';
-  langBtn.textContent=en?'PT':'EN';
-  langBtn.setAttribute('aria-label',en?'PT, mudar para português':'EN, switch to English');
-  themeBtn.setAttribute('aria-label',en?(dark?'Switch to light theme':'Switch to dark theme'):(dark?'Mudar para tema claro':'Mudar para tema escuro'));
+  const en=lang==='en',dark=root.dataset.theme==='dark';
+  $('lang').textContent=en?'PT':'EN';
+  $('lang').setAttribute('aria-label',en?'PT, mudar para português':'EN, switch to English');
+  $('theme').setAttribute('aria-label',en?(dark?'Switch to light theme':'Switch to dark theme'):(dark?'Mudar para tema claro':'Mudar para tema escuro'));
 }
 function swap(sel,key,get,set){
-  document.querySelectorAll(sel).forEach(el=>{
-    const pt='pt'+key; if(el.dataset[pt]==null) el.dataset[pt]=get(el);
-    set(el,lang==='en'?el.dataset['en'+key]:el.dataset[pt]);
-  });
-}
-const say=document.getElementById('say'); let typing;
-function type(){ // the dialog box types its line, like an RPG text box
-  clearInterval(typing); if(still) return;
-  const full=say.textContent; let i=0; say.textContent=''; root.classList.remove('typing');
-  typing=setInterval(()=>{say.textContent=full.slice(0,++i); if(i>=full.length) clearInterval(typing)},22);
+  document.querySelectorAll(sel).forEach(el=>{const pt='pt'+key;if(el.dataset[pt]==null)el.dataset[pt]=get(el);set(el,lang==='en'?el.dataset['en'+key]:el.dataset[pt])});
 }
 function setLang(l){
-  lang=l; root.lang=l==='en'?'en':'pt-BR'; clearInterval(typing);
-  swap('[data-en]','',el=>el.innerHTML,(el,v)=>el.innerHTML=v);
-  swap('[data-en-alt]','Alt',el=>el.alt,(el,v)=>el.alt=v);
-  swap('[data-en-aria]','Aria',el=>el.getAttribute('aria-label'),(el,v)=>el.setAttribute('aria-label',v));
-  store.set('lang',l); labels(); if(document.readyState==='complete') type();
-  if(typeof renderItem==='function'&&typeof slots!=='undefined') renderItem();
-  if(typeof gh!=='undefined') renderGH();
+  lang=l;root.lang=l==='en'?'en':'pt-BR';
+  swap('[data-en]','',e=>e.innerHTML,(e,v)=>e.innerHTML=v);
+  swap('[data-en-alt]','Alt',e=>e.alt,(e,v)=>e.alt=v);
+  swap('[data-en-aria]','Aria',e=>e.getAttribute('aria-label'),(e,v)=>e.setAttribute('aria-label',v));
+  store.set('lang',l);labels();
 }
-langBtn.onclick=()=>setLang(lang==='en'?'pt':'en');
-themeBtn.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store.set('theme',root.dataset.theme);labels()};
-// inventory: category icons, filters and the item card
-const CAT={
-  back:{c:'--r-legend',pt:'Back-end',en:'Back-end',d:'M6 0h2v2H7v1H6v1H5v1H4v1h1v1H4v1H3V7H2v1H1V7H0V6h1V5h1V4h1V3h1V2h1V1h1z'},
-  ui:{c:'--r-rare',pt:'Interface',en:'Interface',d:'M0 1h8v6H0zM1 3v3h6V3z'},
-  data:{c:'--r-epic',pt:'Dados',en:'Data',d:'M2 0h4v1h1v2H6v2H5v2H3V5H2V3H1V1h1z'},
-  infra:{c:'--r-unc',pt:'Infra',en:'Infra',d:'M3 0h2v1h1v1h1v1h1v2H7v1H6v1H5v1H3V7H2V6H1V5H0V3h1V2h1V1h1zM3 3v2h2V3z'}};
-const USED={pro:['Trabalho profissional','Professional work'],pai:['Personal AI','Personal AI'],gol:['É golpe?','Is it a scam?'],dsc:['Descomplica','Descomplica'],rx:['Raio-X do Extrato','Statement X-Ray'],lab:['Laboratório de IA','AI Lab'],map:['Map Tracker','Map Tracker'],gdm:['GDM ERP','GDM ERP'],pl:['Playlistfy','Playlistfy'],eld:['Eldervale Online','Eldervale Online'],frs:['AI Freestyle','AI Freestyle'],ilha:['Ilha Náufraga','Ilha Náufraga'],cv:['Curriculum Generator','Curriculum Generator'],ar:['Ar','Ar'],zt:['Zoom Caption Translator','Zoom Caption Translator'],vh:['Monitor de vagas','Monitor de vagas'],ec:['English Coach','English Coach'],ig:['Instagram Follower Checker','Instagram Follower Checker']};
-const icon=k=>`<svg viewBox="0 0 8 8" aria-hidden="true"><path fill-rule="evenodd" d="${CAT[k].d}"/></svg>`;
-const slots=[...document.querySelectorAll('#bag button')];
-let current=slots[0];
-slots.forEach(b=>{const k=b.dataset.cat;b.style.setProperty('--c',`var(${CAT[k].c})`);b.insertAdjacentHTML('afterbegin',icon(k));
-  b.setAttribute('aria-pressed','false');
-  const show=()=>{current=b;renderItem()};b.addEventListener('click',show);b.addEventListener('mouseenter',show);b.addEventListener('focus',show)});
-function renderItem(){
-  if(!current) return; const k=current.dataset.cat,en=lang==='en'?1:0,card=document.getElementById('item-card');
-  slots.forEach(s=>s.setAttribute('aria-pressed',s===current));
-  card.style.setProperty('--c',`var(${CAT[k].c})`);
-  document.getElementById('card-icon').innerHTML=icon(k);
-  document.getElementById('card-name').textContent=current.lastChild.textContent;
-  document.getElementById('card-cat').textContent=(en?'Category: ':'Categoria: ')+CAT[k][en?'en':'pt'];
-  document.getElementById('card-used').innerHTML=current.dataset.used.split(' ').map(u=>`<li>${USED[u][en]}</li>`).join('');
-}
-document.querySelectorAll('.filters button').forEach(f=>f.onclick=()=>{
-  document.querySelectorAll('.filters button').forEach(o=>o.setAttribute('aria-pressed',o===f));
-  slots.forEach(s=>s.classList.toggle('dim',f.dataset.filter!=='all'&&s.dataset.cat!==f.dataset.filter));
-  const first=slots.find(s=>!s.classList.contains('dim')); if(first){current=first;renderItem()}
-});
-renderItem();
-
-// GitHub panel: live numbers from the public API, with a snapshot (Dec 2026) when the API is unreachable
-let gh={live:false,repos:29,since:2017,last:{name:'personal-ai',at:'2026-07-01'},
-  langs:[['JavaScript',9],['TypeScript',5],['HTML',5],['Dart',5],['Python',3],['CSS',1]],ev:{dio:4,flutter:5,repos:29,web:6}};
-function summarise(user,repos){
-  const own=repos.filter(r=>!r.fork), count={};
-  // GitHub tags Flutter apps as C++ (native runner files); the code is Dart
-  own.forEach(r=>{const l=/flutter/i.test(r.name)?'Dart':r.language; if(l) count[l]=(count[l]||0)+1});
-  const latest=own.slice().sort((a,b)=>b.pushed_at.localeCompare(a.pushed_at))[0];
-  return {live:true,repos:own.length,since:+user.created_at.slice(0,4),last:{name:latest.name,at:latest.pushed_at.slice(0,10)},
-    langs:Object.entries(count).sort((a,b)=>b[1]-a[1]).slice(0,6),
-    ev:{dio:own.filter(r=>/dio/i.test(r.name)).length,flutter:own.filter(r=>/flutter/i.test(r.name)).length,repos:own.length,
-        web:own.filter(r=>r.language==='HTML'||r.language==='CSS').length}};
-}
-function renderGH(){
-  const en=lang==='en', max=Math.max(...gh.langs.map(l=>l[1]));
-  const month=new Date(gh.last.at+'T12:00').toLocaleDateString(en?'en':'pt-BR',{month:'short',year:'numeric'});
-  document.getElementById('gh-repos').textContent=gh.repos;
-  document.getElementById('gh-since').textContent=gh.since;
-  document.getElementById('gh-last').innerHTML=`${gh.last.name}<small>${month}</small>`;
-  document.getElementById('gh-langs').innerHTML=gh.langs.map(([n,v])=>{
-    const t=`${n}: ${v} ${en?(v>1?'repositories':'repository'):(v>1?'repositórios':'repositório')}`;
-    return `<li title="${t}"><span>${n}</span><span class="track" aria-hidden="true"><i style="--v:${Math.round(v/max*100)}%"></i></span><span class="val" aria-label="${t}">${v}</span></li>`}).join('');
-  document.getElementById('gh-status').textContent=gh.live?(en?'Live from the GitHub API.':'Dados ao vivo da API do GitHub.'):(en?'Snapshot from Dec 2026.':'Dados de dez/2026.');
-  const EV={dio:['projetos da DIO no GitHub','DIO projects on GitHub'],flutter:['apps Flutter no GitHub','Flutter apps on GitHub'],
-    repos:['repositórios públicos','public repositories'],web:['projetos em HTML e CSS','HTML and CSS projects']};
-  document.querySelectorAll('#badges li[data-ev]').forEach(li=>{const k=li.dataset.ev;li.querySelector('.ev').innerHTML=`<b class="n">${gh.ev[k]}</b> ${EV[k][en?1:0]}`});
-}
-renderGH();
-addEventListener('load',()=>(window.requestIdleCallback||setTimeout)(async()=>{
-  try{const c=JSON.parse(sessionStorage.getItem('gh')||'null'); if(c&&Date.now()-c.t<36e5){gh=c.d;renderGH();return}}catch(e){}
-  try{
-    const api='https://api.github.com/users/guilhermemiserski';
-    const [u,r]=await Promise.all([fetch(api),fetch(api+'/repos?per_page=100&sort=pushed')]);
-    if(!u.ok||!r.ok) throw 0;
-    gh=summarise(await u.json(),await r.json()); renderGH();
-    try{sessionStorage.setItem('gh',JSON.stringify({t:Date.now(),d:gh}))}catch(e){}
-  }catch(e){/* keep the snapshot */}
-}));
-
+$('lang').onclick=()=>setLang(lang==='en'?'pt':'en');
+$('theme').onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store.set('theme',root.dataset.theme);labels()};
+// small-screen menu
+{const b=$('open'),set=o=>{b.setAttribute('aria-expanded',o);$('menu').classList.toggle('open',o)};
+b.onclick=()=>set(b.getAttribute('aria-expanded')!=='true');
+$('menu').onclick=()=>set(false);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&b.getAttribute('aria-expanded')==='true'){set(false);b.focus()}});
+addEventListener('click',e=>{if(!e.target.closest('.top'))set(false)})}
 // menu marks the section in view
-(()=>{const links=[...document.querySelectorAll('.menu a')],map=new Map(links.map(a=>[a.hash.slice(1),a]));
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.removeAttribute('aria-current'));map.get(e.target.id)?.setAttribute('aria-current','true')}}),{rootMargin:'-45% 0px -50% 0px'});
-  map.forEach((a,id)=>{const s=document.getElementById(id); if(s) io.observe(s)});
-})();
-
+{const links=[...document.querySelectorAll('.menu a')],io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.hash.slice(1)===e.target.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>io.observe(s))}
 setLang(lang);
-addEventListener('load',type); // start typing once the page has loaded, so it doesn't compete with the first paint
 </script>
 </body>
 </html>
